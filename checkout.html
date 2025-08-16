@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - FoodMood</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2><i class="fas fa-utensils"></i> FoodMood</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="login.html" class="nav-link">Login</a></li>
+                    <li><a href="cart.html" class="nav-link cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Checkout Section -->
+    <section class="checkout-section">
+        <div class="container">
+            <div class="checkout-header">
+                <h1>Checkout</h1>
+                <div class="checkout-steps">
+                    <div class="step active">
+                        <span class="step-number">1</span>
+                        <span class="step-text">Delivery</span>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <span class="step-text">Payment</span>
+                    </div>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <span class="step-text">Confirmation</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="checkout-content">
+                <div class="checkout-form">
+                    <div class="form-section">
+                        <h3><i class="fas fa-map-marker-alt"></i> Delivery Information</h3>
+                        <form>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="firstName">First Name</label>
+                                    <input type="text" id="firstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lastName">Last Name</label>
+                                    <input type="text" id="lastName" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="address">Street Address</label>
+                                <input type="text" id="address" required>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="city">City</label>
+                                    <input type="text" id="city" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="zipCode">ZIP Code</label>
+                                    <input type="text" id="zipCode" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="deliveryNotes">Delivery Notes (Optional)</label>
+                                <textarea id="deliveryNotes" rows="3" placeholder="Any special instructions..."></textarea>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="form-section">
+                        <h3><i class="fas fa-clock"></i> Delivery Time</h3>
+                        <div class="delivery-options">
+                            <label class="radio-option">
+                                <input type="radio" name="deliveryTime" value="asap" checked>
+                                <span class="radio-custom"></span>
+                                <span class="option-text">
+                                    <strong>ASAP</strong>
+                                    <small>25-35 minutes</small>
+                                </span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="deliveryTime" value="scheduled">
+                                <span class="radio-custom"></span>
+                                <span class="option-text">
+                                    <strong>Schedule for later</strong>
+                                    <small>Choose your preferred time</small>
+                                </span>
+                            </label>
+                        </div>
+                        <div class="schedule-time" style="display: none;">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="deliveryDate">Date</label>
+                                    <input type="date" id="deliveryDate">
+                                </div>
+                                <div class="form-group">
+                                    <label for="deliveryTimeSlot">Time</label>
+                                    <select id="deliveryTimeSlot">
+                                        <option>12:00 PM - 12:30 PM</option>
+                                        <option>12:30 PM - 1:00 PM</option>
+                                        <option>1:00 PM - 1:30 PM</option>
+                                        <option>1:30 PM - 2:00 PM</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3><i class="fas fa-credit-card"></i> Payment Method</h3>
+                        <div class="payment-methods">
+                            <label class="payment-option">
+                                <input type="radio" name="paymentMethod" value="card" checked>
+                                <span class="payment-icon"><i class="fas fa-credit-card"></i></span>
+                                <span>Credit/Debit Card</span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="paymentMethod" value="paypal">
+                                <span class="payment-icon"><i class="fab fa-paypal"></i></span>
+                                <span>PayPal</span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="paymentMethod" value="cash">
+                                <span class="payment-icon"><i class="fas fa-money-bill-wave"></i></span>
+                                <span>Cash on Delivery</span>
+                            </label>
+                        </div>
+
+                        <div class="card-details">
+                            <div class="form-group">
+                                <label for="cardNumber">Card Number</label>
+                                <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="expiryDate">Expiry Date</label>
+                                    <input type="text" id="expiryDate" placeholder="MM/YY">
+                                </div>
+                                <div class="form-group">
+                                    <label for="cvv">CVV</label>
+                                    <input type="text" id="cvv" placeholder="123">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="cardName">Name on Card</label>
+                                <input type="text" id="cardName">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="order-summary">
+                    <div class="summary-card">
+                        <h3>Order Summary</h3>
+                        <div class="order-items">
+                            <div class="order-item">
+                                <span>Margherita Pizza x2</span>
+                                <span>$25.98</span>
+                            </div>
+                            <div class="order-item">
+                                <span>Classic Burger x1</span>
+                                <span>$9.99</span>
+                            </div>
+                            <div class="order-item">
+                                <span>Alfredo Pasta x1</span>
+                                <span>$13.99</span>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-calculations">
+                            <div class="summary-row">
+                                <span>Subtotal:</span>
+                                <span>$49.96</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Delivery Fee:</span>
+                                <span>$3.99</span>
+                            </div>
+                            <div class="summary-row">
+                                <span>Tax:</span>
+                                <span>$4.32</span>
+                            </div>
+                            <hr>
+                            <div class="summary-row total">
+                                <span>Total:</span>
+                                <span>$58.27</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary btn-full place-order-btn">
+                            <i class="fas fa-check"></i> Place Order
+                        </button>
+
+                        <div class="security-info">
+                            <i class="fas fa-lock"></i>
+                            <small>Your payment information is secure and encrypted</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-utensils"></i> FoodMood</h3>
+                    <p>Delivering happiness one meal at a time</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

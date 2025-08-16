@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - FoodMood</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .nav-logo h2 {
+            color: #ff6b35;
+            font-size: 1.8rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #ff6b35;
+        }
+
+        .cart-icon {
+            position: relative;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #ff6b35;
+            color: white;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .bar {
+            width: 25px;
+            height: 3px;
+            background: #333;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* Page Hero */
+        .page-hero {
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: white;
+            text-align: center;
+            padding: 70px 0 80px;
+            margin-top: 20px;
+            position: relative;
+        }
+
+        /* News Ticker */
+        .news-ticker {
+            width: 100%;
+            height: 50px;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            background: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .ticker-content {
+            display: inline-block;
+            animation: scroll-ticker 80s linear infinite;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: white;
+            white-space: nowrap;
+            line-height: 50px;
+            animation-delay: 0s;
+            transform: translateX(0%);
+        }
+
+        .ticker-item {
+            display: inline-block;
+            margin-right: 5rem;
+            position: relative;
+        }
+
+        .ticker-item .emoji {
+            font-size: 1.3rem;
+            margin-right: 10px;
+        }
+
+        @keyframes scroll-ticker {
+            0% {
+                transform: translateX(0%);
+            }
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+
+        .page-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .page-hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+
+        /* Menu Filters */
+        .menu-filters {
+            background: white;
+            padding: 2rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .filter-search {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+            gap: 10px;
+        }
+
+        .search-input {
+            padding: 12px 20px;
+            border: 2px solid #e9ecef;
+            border-radius: 25px;
+            width: 300px;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        .search-input:focus {
+            border-color: #ff6b35;
+        }
+
+        .search-btn {
+            background: #ff6b35;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .search-btn:hover {
+            background: #e55a2b;
+        }
+
+        .filter-categories {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: transparent;
+            border: 2px solid #e9ecef;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: #ff6b35;
+            color: white;
+            border-color: #ff6b35;
+        }
+
+        /* Menu Section */
+        .menu-section {
+            padding: 4rem 0;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .menu-item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .menu-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .menu-item-info {
+            padding: 1.5rem;
+        }
+
+        .menu-item-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        .menu-item-info p {
+            color: #666;
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+
+        .menu-item-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #ff6b35;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 500;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: #ff6b35;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #e55a2b;
+            transform: translateY(-2px);
+        }
+
+        .btn-small {
+            padding: 8px 16px;
+            font-size: 0.9rem;
+        }
+
+        .btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none !important;
+        }
+
+        /* Loading State */
+        .loading {
+            text-align: center;
+            padding: 4rem 0;
+            color: #666;
+        }
+
+        .loading-spinner {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #ff6b35;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 1rem;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .error-message {
+            text-align: center;
+            padding: 4rem 0;
+            color: #dc3545;
+        }
+
+        .error-message button {
+            margin-top: 1rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: #2c3e50;
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3,
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: #ff6b35;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: #bdc3c7;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: #ff6b35;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: #34495e;
+            border-radius: 50%;
+            transition: background 0.3s;
+        }
+
+        .social-links a:hover {
+            background: #ff6b35;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #34495e;
+            color: #bdc3c7;
+        }
+
+        /* Hide items */
+        .menu-item.hidden {
+            display: none;
+        }
+
+        /* Unavailable items */
+        .menu-item.unavailable {
+            opacity: 0.6;
+        }
+
+        .menu-item.unavailable .btn-primary {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        .unavailable-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #dc3545;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background-color: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0,0,0,0.05);
+                padding: 2rem 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hamburger.active .bar:nth-child(2) {
+                opacity: 0;
+            }
+
+            .hamburger.active .bar:nth-child(1) {
+                transform: translateY(8px) rotate(45deg);
+            }
+
+            .hamburger.active .bar:nth-child(3) {
+                transform: translateY(-8px) rotate(-45deg);
+            }
+
+            .page-hero h1 {
+                font-size: 2rem;
+            }
+
+            .search-input {
+                width: 250px;
+            }
+
+            .filter-categories {
+                justify-content: center;
+            }
+
+            .menu-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .ticker-content {
+                font-size: 1rem;
+                animation: scroll-ticker 70s linear infinite;
+            }
+
+            .ticker-item {
+                margin-right: 4rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .ticker-content {
+                font-size: 0.9rem;
+                animation: scroll-ticker 65s linear infinite;
+            }
+
+            .ticker-item {
+                margin-right: 3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container container">
+                <div class="nav-logo">
+                    <h2>🍴 FoodMood</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="track-order.html" class="nav-link">Track-order</a></li>
+                    <li><a href="cart.html" class="nav-link cart-icon">
+                        🛒
+                        <span class="cart-count">0</span>
+                    </a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menu Hero with News Ticker at the top -->
+    <section class="page-hero">
+        <!-- News Ticker -->
+        <div class="news-ticker">
+            <div class="ticker-content">
+                <span class="ticker-item">
+                    <span class="emoji">🎉</span>
+                    <strong>NEW ARRIVAL!</strong> Try our Special Chicken Biryani - Limited Time Only!
+                </span>
+                <span class="ticker-item">
+                    <span class="emoji">💰</span>
+                    <strong>SAVE 20%</strong> on orders above ৳500 - Use code: SAVE20
+                </span>
+                <span class="ticker-item">
+                    <span class="emoji">🚚</span>
+                    <strong>FREE DELIVERY</strong> for orders above ৳300 in Dhaka area
+                </span>
+                <span class="ticker-item">
+                    <span class="emoji">⏰</span>
+                    <strong>FLASH SALE!</strong> Buy 2 Get 1 Free on all desserts today only
+                </span>
+                <span class="ticker-item">
+                    <span class="emoji">🔥</span>
+                    <strong>HOT DEAL!</strong> Combo meal starting from just ৳199
+                </span>
+                <span class="ticker-item">
+                    <span class="emoji">🍕</span>
+                    <strong>PIZZA MONDAY!</strong> All pizzas 30% off every Monday
+                </span>
+                <span class="ticker-item">
+                    <span class="emoji">📱</span>
+                    <strong>APP EXCLUSIVE!</strong> Download our app for extra 10% discount
+                </span>
+                <span class="ticker-item">
+                    <span class="emoji">⭐</span>
+                    <strong>WEEKEND SPECIAL!</strong> Family pack deals up to 40% off
+                </span>
+                <span class="ticker-item">
+                    <span class="emoji">🎯</span>
+                    <strong>STUDENT DISCOUNT!</strong> Show your ID and get 15% off
+                </span>
+                <span class="ticker-item">
+                    <span class="emoji">🌟</span>
+                    <strong>LOYALTY REWARDS!</strong> Collect points with every order
+                </span>
+            </div>
+        </div>
+
+        <div class="container">
+            <h1>Our Menu</h1>
+            <p>Discover our delicious selection of foods</p>
+        </div>
+    </section>
+
+    <!-- Menu Filters -->
+    <section class="menu-filters">
+        <div class="container">
+            <div class="filter-search">
+                <input type="text" id="searchInput" placeholder="Search for food..." class="search-input">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="filter-categories" id="filterCategories">
+                <button class="filter-btn active" data-category="all">All</button>
+                <!-- Categories will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Items -->
+    <section class="menu-section">
+        <div class="container">
+            <div class="menu-grid" id="menuGrid">
+                <!-- Loading state -->
+                <div class="loading" id="loadingState">
+                    <div class="loading-spinner"></div>
+                    <p>Loading delicious menu items...</p>
+                </div>
+                
+                <!-- Error state -->
+                <div class="error-message" id="errorState" style="display: none;">
+                    <h3>😔 Oops! Something went wrong</h3>
+                    <p>We couldn't load the menu items. Please try again.</p>
+                    <button class="btn btn-primary" onclick="loadMenuItems()">🔄 Retry</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🍴 FoodMood</h3>
+                    <p>Delivering happiness one meal at a time</p>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">🐦</a>
+                        <a href="#">📷</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="track-order.html">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📞 +880 01727590390</p>
+                    <p>✉️ info@foodmood.com</p>
+                    <p>📍 Dhaka, Bangladesh</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FoodMood. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Global variables
+        let menuItems = [];
+        let allCategories = new Set();
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        const cartCountElement = document.querySelector('.cart-count');
+
+        // Mobile Navigation
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+
+        // Load menu items from database
+        async function loadMenuItems() {
+            console.log('Loading menu items from database...');
+            
+            const loadingState = document.getElementById('loadingState');
+            const errorState = document.getElementById('errorState');
+            const menuGrid = document.getElementById('menuGrid');
+            
+            // Show loading state
+            loadingState.style.display = 'block';
+            errorState.style.display = 'none';
+            
+            try {
+                const response = await fetch('admin_api.php?action=getMenuItems');
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                
+                const data = await response.json();
+                
+                if (!data.success) {
+                    throw new Error(data.message || 'Failed to load menu items');
+                }
+                
+                menuItems = data.items || [];
+                console.log(`Loaded ${menuItems.length} menu items`);
+                
+                // Hide loading state
+                loadingState.style.display = 'none';
+                
+                if (menuItems.length === 0) {
+                    showEmptyMenu();
+                    return;
+                }
+                
+                // Extract unique categories
+                allCategories.clear();
+                menuItems.forEach(item => {
+                    if (item.category) {
+                        allCategories.add(item.category.toLowerCase());
+                    }
+                });
+                
+                // Display menu items and categories
+                displayMenuItems(menuItems);
+                displayCategories();
+                
+                // Initialize filtering
+                initializeFiltering();
+                
+                console.log('Menu items loaded successfully');
+                
+            } catch (error) {
+                console.error('Error loading menu items:', error);
+                
+                // Hide loading state and show error
+                loadingState.style.display = 'none';
+                errorState.style.display = 'block';
+                
+                // Show fallback empty menu
+                showEmptyMenu();
+            }
+        }
+
+        // Display menu items
+        function displayMenuItems(items) {
+            const menuGrid = document.getElementById('menuGrid');
+            const loadingState = document.getElementById('loadingState');
+            const errorState = document.getElementById('errorState');
+            
+            // Hide loading and error states
+            loadingState.style.display = 'none';
+            errorState.style.display = 'none';
+            
+            // Clear existing items (except loading and error states)
+            const existingItems = menuGrid.querySelectorAll('.menu-item');
+            existingItems.forEach(item => item.remove());
+            
+            if (items.length === 0) {
+                showEmptyMenu();
+                return;
+            }
+            
+            items.forEach(item => {
+                const isUnavailable = !item.available;
+                const fallbackImage = 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop';
+                
+                const menuItemHTML = `
+                    <div class="menu-item ${isUnavailable ? 'unavailable' : ''}" data-category="${item.category.toLowerCase()}" data-id="${item.id}">
+                        ${isUnavailable ? '<div class="unavailable-badge">Unavailable</div>' : ''}
+                        <img src="${item.image || fallbackImage}" 
+                             alt="${item.name}" 
+                             onerror="this.src='${fallbackImage}'">
+                        <div class="menu-item-info">
+                            <h3>${item.name}</h3>
+                            <p>${item.description}</p>
+                            <div class="menu-item-footer">
+                                <span class="price">৳${parseInt(item.price)}</span>
+                                <button class="btn btn-primary btn-small add-to-cart" 
+                                        data-id="${item.id}" 
+                                        data-name="${item.name}" 
+                                        data-price="${item.price}"
+                                        data-description="${item.description}"
+                                        data-image="${item.image || fallbackImage}"
+                                        ${isUnavailable ? 'disabled' : ''}>
+                                    ${isUnavailable ? '❌ Unavailable' : '➕ Add'}
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                menuGrid.insertAdjacentHTML('beforeend', menuItemHTML);
+            });
+            
+            // Initialize add to cart functionality
+            initializeAddToCart();
+        }
+
+        // Display categories dynamically
+        function displayCategories() {
+            const filterCategories = document.getElementById('filterCategories');
+            
+            // Clear existing categories except "All"
+            const existingCategories = filterCategories.querySelectorAll('.filter-btn:not([data-category="all"])');
+            existingCategories.forEach(btn => btn.remove());
+            
+            // Add categories dynamically
+            const categoryNames = {
+                'bangladesh': 'Bangladeshi',
+                'pizza': 'Pizza',
+                'burger': 'Burgers',
+                'pasta': 'Pasta',
+                'rice': 'Rice',
+                'dessert': 'Desserts',
+                'drinks': 'Drinks'
+            };
+            
+            allCategories.forEach(category => {
+                const categoryButton = document.createElement('button');
+                categoryButton.className = 'filter-btn';
+                categoryButton.setAttribute('data-category', category);
+                categoryButton.textContent = categoryNames[category] || capitalizeFirst(category);
+                filterCategories.appendChild(categoryButton);
+            });
+        }
+
+        // Show empty menu message
+        function showEmptyMenu() {
+            const menuGrid = document.getElementById('menuGrid');
+            const loadingState = document.getElementById('loadingState');
+            const errorState = document.getElementById('errorState');
+            
+            loadingState.style.display = 'none';
+            errorState.style.display = 'none';
+            
+            // Clear existing items
+            const existingItems = menuGrid.querySelectorAll('.menu-item');
+            existingItems.forEach(item => item.remove());
+            
+            const emptyMessage = `
+                <div class="loading">
+                    <h3>🍽️ Menu Coming Soon!</h3>
+                    <p>Our chef is preparing some delicious items for you.</p>
+                    <button class="btn btn-primary" onclick="loadMenuItems()">🔄 Refresh</button>
+                </div>
+            `;
+            
+            menuGrid.insertAdjacentHTML('beforeend', emptyMessage);
+        }
+
+        // Initialize filtering functionality
+        function initializeFiltering() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const searchInput = document.getElementById('searchInput');
+
+            // Filter by category
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    button.classList.add('active');
+
+                    const category = button.getAttribute('data-category');
+                    filterByCategory(category);
+                });
+            });
+
+            // Search functionality
+            searchInput.addEventListener('input', (e) => {
+                const searchTerm = e.target.value.toLowerCase();
+                filterBySearch(searchTerm);
+
+                // Reset category filter when searching
+                if (searchTerm) {
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    document.querySelector('[data-category="all"]').classList.add('active');
+                }
+            });
+        }
+
+        // Filter by category
+        function filterByCategory(category) {
+            const menuItemElements = document.querySelectorAll('.menu-item[data-category]');
+            
+            menuItemElements.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.classList.remove('hidden');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+
+        // Filter by search term
+        function filterBySearch(searchTerm) {
+            const menuItemElements = document.querySelectorAll('.menu-item[data-category]');
+            
+            menuItemElements.forEach(item => {
+                const itemName = item.querySelector('h3').textContent.toLowerCase();
+                const itemDescription = item.querySelector('p').textContent.toLowerCase();
+                
+                if (itemName.includes(searchTerm) || itemDescription.includes(searchTerm)) {
+                    item.classList.remove('hidden');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+
+        // Initialize add to cart functionality
+        function initializeAddToCart() {
+            document.querySelectorAll('.add-to-cart').forEach(button => {
+                button.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    
+                    if (button.disabled) {
+                        return;
+                    }
+                    
+                    const id = button.getAttribute('data-id');
+                    const name = button.getAttribute('data-name');
+                    const price = parseFloat(button.getAttribute('data-price'));
+                    const description = button.getAttribute('data-description');
+                    const image = button.getAttribute('data-image');
+
+                    // Check if item already exists in cart
+                    const existingItem = cart.find(item => item.id === id);
+                    
+                    if (existingItem) {
+                        existingItem.quantity += 1;
+                    } else {
+                        cart.push({
+                            id: id,
+                            name: name,
+                            price: price,
+                            quantity: 1,
+                            description: description,
+                            image: image
+                        });
+                    }
+
+                    // Save to localStorage
+                    localStorage.setItem('cart', JSON.stringify(cart));
+                    updateCartCount();
+
+                    // Visual feedback
+                    const originalText = button.innerHTML;
+                    const originalColor = button.style.background;
+                    
+                    button.innerHTML = '✅ Added';
+                    button.style.background = '#28a745';
+                    
+                    setTimeout(() => {
+                        button.innerHTML = originalText;
+                        button.style.background = originalColor;
+                    }, 1000);
+
+                    console.log(`Added ${name} to cart`);
+                });
+            });
+        }
+
+        // Update cart count
+        function updateCartCount() {
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartCountElement.textContent = totalItems;
+        }
+
+        // Utility function
+        function capitalizeFirst(str) {
+            return str.charAt(0).toUpperCase() + str.slice(1);
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Menu page loading...');
+            
+            // Load cart count
+            updateCartCount();
+            
+            // Load menu items from database
+            loadMenuItems();
+            
+            // Add scroll effect to header
+            window.addEventListener('scroll', () => {
+                const header = document.querySelector('.header');
+                if (window.scrollY > 100) {
+                    header.style.background = 'rgba(255, 255, 255, 0.95)';
+                    header.style.backdropFilter = 'blur(10px)';
+                } else {
+                    header.style.background = '#fff';
+                    header.style.backdropFilter = 'none';
+                }
+            });
+            
+            console.log('Menu page initialized');
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

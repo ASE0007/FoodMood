@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Order - FoodMood</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles - Same as Home Page */
+        .header {
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: transform 0.3s ease;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .nav-logo h2 {
+            color: #ff6b35;
+            font-size: 1.8rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #ff6b35;
+        }
+
+        .cart-icon {
+            position: relative;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #ff6b35;
+            color: white;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .bar {
+            width: 25px;
+            height: 3px;
+            background: #333;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* Button Styles - Same as Home Page */
+        .btn {
+            padding: 14px 35px;
+            border: none;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary {
+            background: #ff6b35;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #e55a2b;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #ff6b35;
+            border: 2px solid #ff6b35;
+        }
+
+        .btn-secondary:hover {
+            background: #ff6b35;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .btn-small {
+            padding: 10px 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Track Order Section */
+        .track-order-section {
+            padding: 120px 0 80px;
+            background: #f8f9fa;
+        }
+
+        .track-order-section h1 {
+            text-align: center;
+            font-size: 2.8rem;
+            color: #ff6b35;
+            margin-bottom: 3rem;
+            font-weight: 700;
+        }
+
+        /* Order Search */
+        .order-search {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+
+        .search-form {
+            display: flex;
+            gap: 1rem;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .search-form input {
+            flex: 1;
+            padding: 14px 20px;
+            border: 2px solid #e9ecef;
+            border-radius: 25px;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        .search-form input:focus {
+            border-color: #ff6b35;
+        }
+
+        /* Order Status */
+        .order-status {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .order-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: white;
+        }
+
+        .order-header h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .order-header p {
+            opacity: 0.9;
+            margin-bottom: 0.3rem;
+        }
+
+        .order-total h4 {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        /* Progress Tracker */
+        .progress-tracker {
+            padding: 2rem;
+        }
+
+        .progress-step {
+            display: flex;
+            align-items: center;
+            padding: 1.5rem 0;
+            position: relative;
+        }
+
+        .progress-step:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            left: 25px;
+            top: 70px;
+            width: 2px;
+            height: 60px;
+            background: #e9ecef;
+        }
+
+        .progress-step.completed::after {
+            background: #ff6b35;
+        }
+
+        .progress-step.active::after {
+            background: linear-gradient(to bottom, #ff6b35 50%, #e9ecef 50%);
+        }
+
+        .step-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1.5rem;
+            font-size: 1.2rem;
+            background: #e9ecef;
+            color: #666;
+        }
+
+        .progress-step.completed .step-icon {
+            background: #ff6b35;
+            color: white;
+        }
+
+        .progress-step.active .step-icon {
+            background: #ff6b35;
+            color: white;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .step-content h4 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .step-content p {
+            color: #666;
+            margin-bottom: 0.3rem;
+        }
+
+        .step-content small {
+            color: #ff6b35;
+            font-weight: 600;
+        }
+
+        /* Order Items */
+        .order-items {
+            padding: 2rem;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .order-items h4 {
+            color: #ff6b35;
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .order-item {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            background: #f8f9fa;
+            border-radius: 15px;
+            margin-bottom: 1rem;
+        }
+
+        .order-item img {
+            width: 60px;
+            height: 60px;
+            border-radius: 10px;
+            object-fit: cover;
+            margin-right: 1rem;
+        }
+
+        .item-details {
+            flex: 1;
+        }
+
+        .item-details h5 {
+            color: #333;
+            margin-bottom: 0.3rem;
+        }
+
+        .item-details p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .item-price {
+            font-weight: bold;
+            color: #ff6b35;
+            font-size: 1.1rem;
+        }
+
+        /* Delivery Information */
+        .delivery-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            padding: 2rem;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .delivery-details h4,
+        .driver-info h4 {
+            color: #ff6b35;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .delivery-details p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .driver-card {
+            display: flex;
+            align-items: center;
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 15px;
+        }
+
+        .driver-avatar {
+            font-size: 3rem;
+            color: #ff6b35;
+            margin-right: 1rem;
+        }
+
+        .driver-details h5 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .driver-details p {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        .footer {
+            background: #2c3e50;
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            text-align: center;
+        }
+
+        .footer-section h3 {
+            color: #ff6b35;
+            margin-bottom: 1rem;
+        }
+
+        .footer-section p {
+            color: #bdc3c7;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background-color: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0,0,0,0.05);
+                padding: 2rem 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hamburger.active .bar:nth-child(2) {
+                opacity: 0;
+            }
+
+            .hamburger.active .bar:nth-child(1) {
+                transform: translateY(8px) rotate(45deg);
+            }
+
+            .hamburger.active .bar:nth-child(3) {
+                transform: translateY(-8px) rotate(-45deg);
+            }
+
+            .search-form {
+                flex-direction: column;
+            }
+
+            .order-header {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            .delivery-info {
+                grid-template-columns: 1fr;
+            }
+
+            .track-order-section h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header - Same as Home Page -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container container">
+                <div class="nav-logo">
+                    <h2>🍴 FoodMood</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="track-order.html" class="nav-link active">Track-order</a></li>
+                    <li><a href="cart.html" class="nav-link cart-icon">
+                        🛒
+                        <span class="cart-count">0</span>
+                    </a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Track Order Section -->
+    <section class="track-order-section">
+        <div class="container">
+            <h1>Track Your Order</h1>
+            
+            <!-- Order Search -->
+            <div class="order-search">
+                <div class="search-form">
+                    <input type="text" placeholder="Enter your order ID" id="orderIdInput">
+                    <button class="btn btn-primary">🔍 Track Order</button>
+                </div>
+            </div>
+
+            <!-- Order Status -->
+            <div class="order-status">
+                <div class="order-header">
+                    <div class="order-info">
+                        <h3>Order #FM123456</h3>
+                        <p>Placed on July 30, 2025 at 2:15 PM</p>
+                        <p>Estimated delivery: 25-35 minutes</p>
+                    </div>
+                    <div class="order-total">
+                        <h4>৳1150</h4>
+                    </div>
+                </div>
+
+                <!-- Progress Tracker -->
+                <div class="progress-tracker">
+                    <div class="progress-step completed">
+                        <div class="step-icon">
+                            ✅
+                        </div>
+                        <div class="step-content">
+                            <h4>Order Received</h4>
+                            <p>We've received your order</p>
+                            <small>2:15 PM</small>
+                        </div>
+                    </div>
+
+                    <div class="progress-step completed">
+                        <div class="step-icon">
+                            🍳
+                        </div>
+                        <div class="step-content">
+                            <h4>Preparing</h4>
+                            <p>Our chefs are preparing your food</p>
+                            <small>2:20 PM</small>
+                        </div>
+                    </div>
+
+                    <div class="progress-step active">
+                        <div class="step-icon">
+                            🏍️
+                        </div>
+                        <div class="step-content">
+                            <h4>On the Way</h4>
+                            <p>Your order is being delivered</p>
+                            <small>Expected: 2:45 PM</small>
+                        </div>
+                    </div>
+
+                    <div class="progress-step">
+                        <div class="step-icon">
+                            🏠
+                        </div>
+                        <div class="step-content">
+                            <h4>Delivered</h4>
+                            <p>Order delivered successfully</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Items -->
+                <div class="order-items">
+                    <h4>Order Items</h4>
+                    <div class="item-list">
+                        <div class="order-item">
+                            <img src="https://media.licdn.com/dms/image/v2/D5622AQH2PrpvtMQNAA/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1723486642788?e=2147483647&v=beta&t=qrXXVKtZi-mLRNXH-ThOBizAhqW_YlGAGqS438RUmv8" alt="Kacchi Biryani">
+                            <div class="item-details">
+                                <h5>Kacchi Biryani</h5>
+                                <p>Quantity: 2</p>
+                            </div>
+                            <div class="item-price">৳900</div>
+                        </div>
+                        <div class="order-item">
+                            <img src="https://images.unsplash.com/photo-1631292784640-2b24be784d5d?w=300&h=200&fit=crop" alt="Beef Bhuna">
+                            <div class="item-details">
+                                <h5>Beef Bhuna</h5>
+                                <p>Quantity: 1</p>
+                            </div>
+                            <div class="item-price">৳320</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Delivery Information -->
+                <div class="delivery-info">
+                    <div class="delivery-details">
+                        <h4>📍 Delivery Address</h4>
+                        <p>House 25, Road 12<br>
+                        Dhanmondi, Dhaka 1205<br>
+                        Phone: +880 01727590390</p>
+                    </div>
+                    <div class="driver-info">
+                        <h4>👨‍🍳 Delivery Driver</h4>
+                        <div class="driver-card">
+                            <div class="driver-avatar">
+                                👤
+                            </div>
+                            <div class="driver-details">
+                                <h5>Mohammad Rahman</h5>
+                                <p>Rating: ⭐⭐⭐⭐⭐</p>
+                                <button class="btn btn-secondary btn-small">
+                                    📞 Call Driver
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🍴 FoodMood</h3>
+                    <p>Delivering authentic Bangladeshi flavors to your doorstep across Dhaka and beyond</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle - Same as Home Page
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+
+        // Initialize cart count
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        const cartCountElement = document.querySelector('.cart-count');
+        
+        function updateCartCount() {
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartCountElement.textContent = totalItems;
+        }
+        
+        updateCartCount();
+    </script>
+</body>
+</html>

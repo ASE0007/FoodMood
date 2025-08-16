@@ -1,0 +1,1620 @@
+[2025-08-12 17:53:23] Admin API called
+[2025-08-12 17:53:23] Database connected successfully
+[2025-08-12 17:53:23] Tables created/verified successfully
+[2025-08-12 17:53:23] Action requested: 
+[2025-08-12 17:53:23] Invalid action: 
+[2025-08-12 17:53:23] Admin API execution completed
+[2025-08-12 17:56:03] Admin API called
+[2025-08-12 17:56:03] Database connected successfully
+[2025-08-12 17:56:03] Tables created/verified successfully
+[2025-08-12 17:56:03] Action requested: 
+[2025-08-12 17:56:03] Invalid action: 
+[2025-08-12 17:56:03] Admin API execution completed
+[2025-08-12 17:56:07] Admin API called
+[2025-08-12 17:56:07] Database connected successfully
+[2025-08-12 17:56:07] Tables created/verified successfully
+[2025-08-12 17:56:07] Action requested: getDashboardStats
+[2025-08-12 17:56:07] Dashboard stats calculated successfully
+[2025-08-12 17:56:07] Admin API execution completed
+[2025-08-12 17:56:07] Admin API called
+[2025-08-12 17:56:07] Database connected successfully
+[2025-08-12 17:56:07] Tables created/verified successfully
+[2025-08-12 17:56:07] Action requested: getMenuItems
+[2025-08-12 17:56:07] Menu items fetched: 9
+[2025-08-12 17:56:07] Admin API execution completed
+[2025-08-12 17:56:07] Admin API called
+[2025-08-12 17:56:07] Database connected successfully
+[2025-08-12 17:56:07] Tables created/verified successfully
+[2025-08-12 17:56:07] Action requested: getRecentOrders
+[2025-08-12 17:56:07] Recent orders fetched: 8
+[2025-08-12 17:56:07] Admin API execution completed
+[2025-08-12 17:56:07] Admin API called
+[2025-08-12 17:56:07] Database connected successfully
+[2025-08-12 17:56:07] Tables created/verified successfully
+[2025-08-12 17:56:07] Action requested: getPopularItems
+[2025-08-12 17:56:07] Popular items fetched: 10
+[2025-08-12 17:56:07] Admin API execution completed
+[2025-08-12 17:56:22] Admin API called
+[2025-08-12 17:56:22] Database connected successfully
+[2025-08-12 17:56:22] Tables created/verified successfully
+[2025-08-12 17:56:22] Action requested: getOrdersManagement
+[2025-08-12 17:56:22] Orders management fetched: 8
+[2025-08-12 17:56:22] Admin API execution completed
+[2025-08-12 17:56:33] Admin API called
+[2025-08-12 17:56:33] Database connected successfully
+[2025-08-12 17:56:33] Tables created/verified successfully
+[2025-08-12 17:56:33] Action requested: getMenuItems
+[2025-08-12 17:56:33] Menu items fetched: 9
+[2025-08-12 17:56:33] Admin API execution completed
+[2025-08-12 17:56:38] Admin API called
+[2025-08-12 17:56:38] Database connected successfully
+[2025-08-12 17:56:38] Tables created/verified successfully
+[2025-08-12 17:56:38] Action requested: getCustomers
+[2025-08-12 17:56:38] Customers fetched: 7
+[2025-08-12 17:56:38] Admin API execution completed
+[2025-08-12 17:56:45] Admin API called
+[2025-08-12 17:56:45] Database connected successfully
+[2025-08-12 17:56:45] Tables created/verified successfully
+[2025-08-12 17:56:45] Action requested: getAnalytics
+[2025-08-12 17:56:45] Analytics fetched for period: month
+[2025-08-12 17:56:45] Admin API execution completed
+[2025-08-12 17:56:52] Admin API called
+[2025-08-12 17:56:52] Database connected successfully
+[2025-08-12 17:56:52] Tables created/verified successfully
+[2025-08-12 17:56:52] Action requested: getCustomers
+[2025-08-12 17:56:52] Customers fetched: 7
+[2025-08-12 17:56:52] Admin API execution completed
+[2025-08-12 17:57:14] Admin API called
+[2025-08-12 17:57:14] Database connected successfully
+[2025-08-12 17:57:14] Tables created/verified successfully
+[2025-08-12 17:57:14] Action requested: getRecentOrders
+[2025-08-12 17:57:14] Recent orders fetched: 8
+[2025-08-12 17:57:14] Admin API execution completed
+[2025-08-12 17:57:14] Admin API called
+[2025-08-12 17:57:14] Database connected successfully
+[2025-08-12 17:57:14] Tables created/verified successfully
+[2025-08-12 17:57:14] Action requested: getPopularItems
+[2025-08-12 17:57:14] Popular items fetched: 10
+[2025-08-12 17:57:14] Admin API execution completed
+[2025-08-12 17:57:14] Admin API called
+[2025-08-12 17:57:14] Database connected successfully
+[2025-08-12 17:57:14] Tables created/verified successfully
+[2025-08-12 17:57:14] Action requested: getDashboardStats
+[2025-08-12 17:57:14] Dashboard stats calculated successfully
+[2025-08-12 17:57:14] Admin API execution completed
+[2025-08-12 17:58:24] Admin API called
+[2025-08-12 17:58:24] Database connected successfully
+[2025-08-12 17:58:24] Tables created/verified successfully
+[2025-08-12 17:58:24] Action requested: getOrdersManagement
+[2025-08-12 17:58:24] Orders management fetched: 8
+[2025-08-12 17:58:24] Admin API execution completed
+[2025-08-12 17:59:04] Admin API called
+[2025-08-12 17:59:04] Database connected successfully
+[2025-08-12 17:59:04] Tables created/verified successfully
+[2025-08-12 17:59:04] Action requested: getMenuItems
+[2025-08-12 17:59:04] Menu items fetched: 9
+[2025-08-12 17:59:04] Admin API execution completed
+[2025-08-12 17:59:10] Admin API called
+[2025-08-12 17:59:10] Database connected successfully
+[2025-08-12 17:59:10] Tables created/verified successfully
+[2025-08-12 17:59:10] Action requested: getCustomers
+[2025-08-12 17:59:10] Customers fetched: 7
+[2025-08-12 17:59:10] Admin API execution completed
+[2025-08-12 17:59:14] Admin API called
+[2025-08-12 17:59:14] Database connected successfully
+[2025-08-12 17:59:14] Tables created/verified successfully
+[2025-08-12 17:59:14] Action requested: getOrdersManagement
+[2025-08-12 17:59:14] Orders management fetched: 8
+[2025-08-12 17:59:14] Admin API execution completed
+[2025-08-12 17:59:15] Admin API called
+[2025-08-12 17:59:15] Database connected successfully
+[2025-08-12 17:59:15] Tables created/verified successfully
+[2025-08-12 17:59:15] Action requested: getCustomers
+[2025-08-12 17:59:15] Customers fetched: 7
+[2025-08-12 17:59:15] Admin API execution completed
+[2025-08-12 17:59:17] Admin API called
+[2025-08-12 17:59:17] Database connected successfully
+[2025-08-12 17:59:17] Tables created/verified successfully
+[2025-08-12 17:59:17] Action requested: getCustomerDetails
+[2025-08-12 17:59:17] Customer details fetched for: 4
+[2025-08-12 17:59:17] Admin API execution completed
+[2025-08-12 18:00:12] Admin API called
+[2025-08-12 18:00:12] Database connected successfully
+[2025-08-12 18:00:12] Tables created/verified successfully
+[2025-08-12 18:00:12] Action requested: getAnalytics
+[2025-08-12 18:00:12] Analytics fetched for period: month
+[2025-08-12 18:00:12] Admin API execution completed
+[2025-08-12 18:18:31] Admin API called
+[2025-08-12 18:18:31] Database connected successfully
+[2025-08-12 18:18:31] Tables created/verified successfully
+[2025-08-12 18:18:31] Action requested: getRecentOrders
+[2025-08-12 18:18:31] Recent orders fetched: 8
+[2025-08-12 18:18:31] Admin API execution completed
+[2025-08-12 18:18:31] Admin API called
+[2025-08-12 18:18:31] Database connected successfully
+[2025-08-12 18:18:31] Tables created/verified successfully
+[2025-08-12 18:18:31] Action requested: getDashboardStats
+[2025-08-12 18:18:31] Dashboard stats calculated successfully
+[2025-08-12 18:18:31] Admin API execution completed
+[2025-08-12 18:18:31] Admin API called
+[2025-08-12 18:18:31] Database connected successfully
+[2025-08-12 18:18:31] Tables created/verified successfully
+[2025-08-12 18:18:31] Action requested: getPopularItems
+[2025-08-12 18:18:31] Popular items fetched: 10
+[2025-08-12 18:18:31] Admin API execution completed
+[2025-08-12 18:18:31] Admin API called
+[2025-08-12 18:18:31] Database connected successfully
+[2025-08-12 18:18:31] Tables created/verified successfully
+[2025-08-12 18:18:31] Action requested: getMenuItems
+[2025-08-12 18:18:31] Menu items fetched: 9
+[2025-08-12 18:18:31] Admin API execution completed
+[2025-08-12 18:18:41] Admin API called
+[2025-08-12 18:18:41] Database connected successfully
+[2025-08-12 18:18:41] Tables created/verified successfully
+[2025-08-12 18:18:41] Action requested: getOrdersManagement
+[2025-08-12 18:18:41] Orders management fetched: 8
+[2025-08-12 18:18:41] Admin API execution completed
+[2025-08-12 18:19:05] Admin API called
+[2025-08-12 18:19:05] Database connected successfully
+[2025-08-12 18:19:05] Tables created/verified successfully
+[2025-08-12 18:19:05] Action requested: getMenuItems
+[2025-08-12 18:19:05] Menu items fetched: 9
+[2025-08-12 18:19:05] Admin API execution completed
+[2025-08-12 18:19:06] Admin API called
+[2025-08-12 18:19:06] Database connected successfully
+[2025-08-12 18:19:06] Tables created/verified successfully
+[2025-08-12 18:19:06] Action requested: getCustomers
+[2025-08-12 18:19:07] Customers fetched: 7
+[2025-08-12 18:19:07] Admin API execution completed
+[2025-08-12 18:19:07] Admin API called
+[2025-08-12 18:19:07] Database connected successfully
+[2025-08-12 18:19:07] Tables created/verified successfully
+[2025-08-12 18:19:07] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:07] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:07] Admin API execution completed
+[2025-08-12 18:19:07] Admin API called
+[2025-08-12 18:19:07] Database connected successfully
+[2025-08-12 18:19:07] Tables created/verified successfully
+[2025-08-12 18:19:07] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:07] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:07] Admin API execution completed
+[2025-08-12 18:19:07] Admin API called
+[2025-08-12 18:19:07] Database connected successfully
+[2025-08-12 18:19:07] Tables created/verified successfully
+[2025-08-12 18:19:07] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:07] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:07] Admin API execution completed
+[2025-08-12 18:19:07] Admin API called
+[2025-08-12 18:19:07] Database connected successfully
+[2025-08-12 18:19:07] Tables created/verified successfully
+[2025-08-12 18:19:07] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:07] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:07] Admin API execution completed
+[2025-08-12 18:19:07] Admin API called
+[2025-08-12 18:19:07] Database connected successfully
+[2025-08-12 18:19:07] Tables created/verified successfully
+[2025-08-12 18:19:07] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:07] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:07] Admin API execution completed
+[2025-08-12 18:19:07] Admin API called
+[2025-08-12 18:19:07] Database connected successfully
+[2025-08-12 18:19:07] Tables created/verified successfully
+[2025-08-12 18:19:07] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:07] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:07] Admin API execution completed
+[2025-08-12 18:19:07] Admin API called
+[2025-08-12 18:19:07] Database connected successfully
+[2025-08-12 18:19:07] Tables created/verified successfully
+[2025-08-12 18:19:07] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:07] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:07] Admin API execution completed
+[2025-08-12 18:19:10] Admin API called
+[2025-08-12 18:19:10] Database connected successfully
+[2025-08-12 18:19:10] Tables created/verified successfully
+[2025-08-12 18:19:10] Action requested: getAnalytics
+[2025-08-12 18:19:10] Analytics fetched for period: month
+[2025-08-12 18:19:10] Admin API execution completed
+[2025-08-12 18:19:12] Admin API called
+[2025-08-12 18:19:12] Database connected successfully
+[2025-08-12 18:19:12] Tables created/verified successfully
+[2025-08-12 18:19:12] Action requested: getCustomers
+[2025-08-12 18:19:12] Customers fetched: 7
+[2025-08-12 18:19:12] Admin API execution completed
+[2025-08-12 18:19:12] Admin API called
+[2025-08-12 18:19:12] Database connected successfully
+[2025-08-12 18:19:12] Tables created/verified successfully
+[2025-08-12 18:19:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:12] Admin API execution completed
+[2025-08-12 18:19:12] Admin API called
+[2025-08-12 18:19:12] Database connected successfully
+[2025-08-12 18:19:12] Tables created/verified successfully
+[2025-08-12 18:19:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:12] Admin API execution completed
+[2025-08-12 18:19:12] Admin API called
+[2025-08-12 18:19:12] Database connected successfully
+[2025-08-12 18:19:12] Tables created/verified successfully
+[2025-08-12 18:19:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:12] Admin API execution completed
+[2025-08-12 18:19:12] Admin API called
+[2025-08-12 18:19:12] Database connected successfully
+[2025-08-12 18:19:12] Tables created/verified successfully
+[2025-08-12 18:19:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:12] Admin API execution completed
+[2025-08-12 18:19:12] Admin API called
+[2025-08-12 18:19:12] Database connected successfully
+[2025-08-12 18:19:12] Tables created/verified successfully
+[2025-08-12 18:19:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:12] Admin API execution completed
+[2025-08-12 18:19:12] Admin API called
+[2025-08-12 18:19:12] Database connected successfully
+[2025-08-12 18:19:12] Tables created/verified successfully
+[2025-08-12 18:19:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:12] Admin API execution completed
+[2025-08-12 18:19:12] Admin API called
+[2025-08-12 18:19:12] Database connected successfully
+[2025-08-12 18:19:12] Tables created/verified successfully
+[2025-08-12 18:19:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:19:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:19:12] Admin API execution completed
+[2025-08-12 18:19:13] Admin API called
+[2025-08-12 18:19:13] Database connected successfully
+[2025-08-12 18:19:13] Tables created/verified successfully
+[2025-08-12 18:19:13] Action requested: getDashboardStats
+[2025-08-12 18:19:13] Dashboard stats calculated successfully
+[2025-08-12 18:19:13] Admin API execution completed
+[2025-08-12 18:19:13] Admin API called
+[2025-08-12 18:19:13] Database connected successfully
+[2025-08-12 18:19:13] Tables created/verified successfully
+[2025-08-12 18:19:13] Action requested: getPopularItems
+[2025-08-12 18:19:13] Popular items fetched: 10
+[2025-08-12 18:19:13] Admin API execution completed
+[2025-08-12 18:19:13] Admin API called
+[2025-08-12 18:19:13] Database connected successfully
+[2025-08-12 18:19:13] Tables created/verified successfully
+[2025-08-12 18:19:13] Action requested: getRecentOrders
+[2025-08-12 18:19:13] Recent orders fetched: 8
+[2025-08-12 18:19:13] Admin API execution completed
+[2025-08-12 18:20:07] Admin API called
+[2025-08-12 18:20:07] Database connected successfully
+[2025-08-12 18:20:07] Tables created/verified successfully
+[2025-08-12 18:20:07] Action requested: getOrdersManagement
+[2025-08-12 18:20:07] Orders management fetched: 8
+[2025-08-12 18:20:07] Admin API execution completed
+[2025-08-12 18:25:09] Admin API called
+[2025-08-12 18:25:09] Database connected successfully
+[2025-08-12 18:25:09] Tables created/verified successfully
+[2025-08-12 18:25:09] Action requested: getMenuItems
+[2025-08-12 18:25:09] Menu items fetched: 9
+[2025-08-12 18:25:09] Admin API execution completed
+[2025-08-12 18:25:12] Admin API called
+[2025-08-12 18:25:12] Database connected successfully
+[2025-08-12 18:25:12] Tables created/verified successfully
+[2025-08-12 18:25:12] Action requested: getCustomers
+[2025-08-12 18:25:12] Customers fetched: 7
+[2025-08-12 18:25:12] Admin API execution completed
+[2025-08-12 18:25:12] Admin API called
+[2025-08-12 18:25:12] Database connected successfully
+[2025-08-12 18:25:12] Tables created/verified successfully
+[2025-08-12 18:25:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:25:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:25:12] Admin API execution completed
+[2025-08-12 18:25:12] Admin API called
+[2025-08-12 18:25:12] Database connected successfully
+[2025-08-12 18:25:12] Tables created/verified successfully
+[2025-08-12 18:25:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:25:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:25:12] Admin API execution completed
+[2025-08-12 18:25:12] Admin API called
+[2025-08-12 18:25:12] Database connected successfully
+[2025-08-12 18:25:12] Tables created/verified successfully
+[2025-08-12 18:25:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:25:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:25:12] Admin API execution completed
+[2025-08-12 18:25:12] Admin API called
+[2025-08-12 18:25:12] Database connected successfully
+[2025-08-12 18:25:12] Tables created/verified successfully
+[2025-08-12 18:25:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:25:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:25:12] Admin API execution completed
+[2025-08-12 18:25:12] Admin API called
+[2025-08-12 18:25:12] Database connected successfully
+[2025-08-12 18:25:12] Tables created/verified successfully
+[2025-08-12 18:25:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:25:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:25:12] Admin API execution completed
+[2025-08-12 18:25:12] Admin API called
+[2025-08-12 18:25:12] Database connected successfully
+[2025-08-12 18:25:12] Tables created/verified successfully
+[2025-08-12 18:25:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:25:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:25:12] Admin API execution completed
+[2025-08-12 18:25:12] Admin API called
+[2025-08-12 18:25:12] Database connected successfully
+[2025-08-12 18:25:12] Tables created/verified successfully
+[2025-08-12 18:25:12] Action requested: getCustomerOrderStatus
+[2025-08-12 18:25:12] Invalid action: getCustomerOrderStatus
+[2025-08-12 18:25:12] Admin API execution completed
+[2025-08-12 18:25:31] Admin API called
+[2025-08-12 18:25:31] Database connected successfully
+[2025-08-12 18:25:31] Tables created/verified successfully
+[2025-08-12 18:25:31] Action requested: getCustomerDetails
+[2025-08-12 18:25:31] Customer details fetched for: 6
+[2025-08-12 18:25:31] Admin API execution completed
+[2025-08-12 18:25:34] Admin API called
+[2025-08-12 18:25:34] Database connected successfully
+[2025-08-12 18:25:34] Tables created/verified successfully
+[2025-08-12 18:25:34] Action requested: getAnalytics
+[2025-08-12 18:25:34] Analytics fetched for period: month
+[2025-08-12 18:25:34] Admin API execution completed
+[2025-08-12 18:31:59] Admin API called
+[2025-08-12 18:31:59] Database connected successfully
+[2025-08-12 18:31:59] Tables created/verified successfully
+[2025-08-12 18:31:59] Action requested: getDashboardStats
+[2025-08-12 18:31:59] Dashboard stats calculated successfully
+[2025-08-12 18:31:59] Admin API execution completed
+[2025-08-12 18:31:59] Admin API called
+[2025-08-12 18:31:59] Database connected successfully
+[2025-08-12 18:31:59] Tables created/verified successfully
+[2025-08-12 18:31:59] Action requested: getRecentOrders
+[2025-08-12 18:31:59] Recent orders fetched: 8
+[2025-08-12 18:31:59] Admin API execution completed
+[2025-08-12 18:31:59] Admin API called
+[2025-08-12 18:31:59] Database connected successfully
+[2025-08-12 18:31:59] Tables created/verified successfully
+[2025-08-12 18:31:59] Action requested: getPopularItems
+[2025-08-12 18:31:59] Popular items fetched: 10
+[2025-08-12 18:31:59] Admin API execution completed
+[2025-08-12 18:31:59] Admin API called
+[2025-08-12 18:31:59] Database connected successfully
+[2025-08-12 18:31:59] Tables created/verified successfully
+[2025-08-12 18:31:59] Action requested: getMenuItems
+[2025-08-12 18:31:59] Menu items fetched: 9
+[2025-08-12 18:31:59] Admin API execution completed
+[2025-08-12 18:32:13] Admin API called
+[2025-08-12 18:32:13] Database connected successfully
+[2025-08-12 18:32:13] Tables created/verified successfully
+[2025-08-12 18:32:13] Action requested: getOrdersManagement
+[2025-08-12 18:32:13] Orders management fetched: 8
+[2025-08-12 18:32:13] Admin API execution completed
+[2025-08-12 18:32:22] Admin API called
+[2025-08-12 18:32:22] Database connected successfully
+[2025-08-12 18:32:22] Tables created/verified successfully
+[2025-08-12 18:32:22] Action requested: getMenuItems
+[2025-08-12 18:32:22] Menu items fetched: 9
+[2025-08-12 18:32:22] Admin API execution completed
+[2025-08-12 18:32:23] Admin API called
+[2025-08-12 18:32:23] Database connected successfully
+[2025-08-12 18:32:23] Tables created/verified successfully
+[2025-08-12 18:32:23] Action requested: getCustomers
+[2025-08-12 18:32:23] Customers fetched: 7
+[2025-08-12 18:32:23] Admin API execution completed
+[2025-08-12 18:32:23] Admin API called
+[2025-08-12 18:32:23] Database connected successfully
+[2025-08-12 18:32:23] Tables created/verified successfully
+[2025-08-12 18:32:23] Action requested: getCustomerDetails
+[2025-08-12 18:32:23] Customer details fetched for: 7
+[2025-08-12 18:32:23] Admin API execution completed
+[2025-08-12 18:32:23] Admin API called
+[2025-08-12 18:32:23] Database connected successfully
+[2025-08-12 18:32:23] Tables created/verified successfully
+[2025-08-12 18:32:23] Action requested: getCustomerDetails
+[2025-08-12 18:32:23] Customer details fetched for: 5
+[2025-08-12 18:32:23] Admin API execution completed
+[2025-08-12 18:32:23] Admin API called
+[2025-08-12 18:32:23] Database connected successfully
+[2025-08-12 18:32:23] Tables created/verified successfully
+[2025-08-12 18:32:23] Action requested: getCustomerDetails
+[2025-08-12 18:32:23] Customer details fetched for: 3
+[2025-08-12 18:32:23] Admin API execution completed
+[2025-08-12 18:32:23] Admin API called
+[2025-08-12 18:32:23] Database connected successfully
+[2025-08-12 18:32:23] Tables created/verified successfully
+[2025-08-12 18:32:23] Action requested: getCustomerDetails
+[2025-08-12 18:32:23] Customer details fetched for: 2
+[2025-08-12 18:32:23] Admin API execution completed
+[2025-08-12 18:32:23] Admin API called
+[2025-08-12 18:32:23] Database connected successfully
+[2025-08-12 18:32:23] Tables created/verified successfully
+[2025-08-12 18:32:23] Action requested: getCustomerDetails
+[2025-08-12 18:32:23] Customer details fetched for: 1
+[2025-08-12 18:32:23] Admin API execution completed
+[2025-08-12 18:32:23] Admin API called
+[2025-08-12 18:32:23] Database connected successfully
+[2025-08-12 18:32:23] Tables created/verified successfully
+[2025-08-12 18:32:23] Action requested: getCustomerDetails
+[2025-08-12 18:32:23] Customer details fetched for: 6
+[2025-08-12 18:32:23] Admin API execution completed
+[2025-08-12 18:32:23] Admin API called
+[2025-08-12 18:32:23] Database connected successfully
+[2025-08-12 18:32:23] Tables created/verified successfully
+[2025-08-12 18:32:23] Action requested: getCustomerDetails
+[2025-08-12 18:32:23] Customer details fetched for: 4
+[2025-08-12 18:32:23] Admin API execution completed
+[2025-08-12 18:32:27] Admin API called
+[2025-08-12 18:32:27] Database connected successfully
+[2025-08-12 18:32:27] Tables created/verified successfully
+[2025-08-12 18:32:27] Action requested: getAnalytics
+[2025-08-12 18:32:27] Analytics fetched for period: month
+[2025-08-12 18:32:27] Admin API execution completed
+[2025-08-12 18:32:31] Admin API called
+[2025-08-12 18:32:31] Database connected successfully
+[2025-08-12 18:32:31] Tables created/verified successfully
+[2025-08-12 18:32:31] Action requested: getDashboardStats
+[2025-08-12 18:32:31] Dashboard stats calculated successfully
+[2025-08-12 18:32:31] Admin API execution completed
+[2025-08-12 18:32:31] Admin API called
+[2025-08-12 18:32:31] Database connected successfully
+[2025-08-12 18:32:31] Tables created/verified successfully
+[2025-08-12 18:32:31] Action requested: getRecentOrders
+[2025-08-12 18:32:31] Recent orders fetched: 8
+[2025-08-12 18:32:31] Admin API execution completed
+[2025-08-12 18:32:31] Admin API called
+[2025-08-12 18:32:31] Database connected successfully
+[2025-08-12 18:32:31] Tables created/verified successfully
+[2025-08-12 18:32:31] Action requested: getPopularItems
+[2025-08-12 18:32:31] Popular items fetched: 10
+[2025-08-12 18:32:31] Admin API execution completed
+[2025-08-12 18:33:38] Admin API called
+[2025-08-12 18:33:38] Database connected successfully
+[2025-08-12 18:33:38] Tables created/verified successfully
+[2025-08-12 18:33:38] Action requested: getOrdersManagement
+[2025-08-12 18:33:38] Orders management fetched: 8
+[2025-08-12 18:33:38] Admin API execution completed
+[2025-08-12 18:34:09] Admin API called
+[2025-08-12 18:34:09] Database connected successfully
+[2025-08-12 18:34:09] Tables created/verified successfully
+[2025-08-12 18:34:09] Action requested: getCustomers
+[2025-08-12 18:34:09] Customers fetched: 7
+[2025-08-12 18:34:09] Admin API execution completed
+[2025-08-12 18:34:09] Admin API called
+[2025-08-12 18:34:09] Database connected successfully
+[2025-08-12 18:34:09] Tables created/verified successfully
+[2025-08-12 18:34:09] Action requested: getCustomerDetails
+[2025-08-12 18:34:09] Customer details fetched for: 7
+[2025-08-12 18:34:09] Admin API execution completed
+[2025-08-12 18:34:09] Admin API called
+[2025-08-12 18:34:09] Database connected successfully
+[2025-08-12 18:34:09] Tables created/verified successfully
+[2025-08-12 18:34:09] Action requested: getCustomerDetails
+[2025-08-12 18:34:09] Customer details fetched for: 6
+[2025-08-12 18:34:09] Admin API execution completed
+[2025-08-12 18:34:09] Admin API called
+[2025-08-12 18:34:09] Database connected successfully
+[2025-08-12 18:34:09] Tables created/verified successfully
+[2025-08-12 18:34:09] Action requested: getCustomerDetails
+[2025-08-12 18:34:09] Customer details fetched for: 5
+[2025-08-12 18:34:09] Admin API execution completed
+[2025-08-12 18:34:09] Admin API called
+[2025-08-12 18:34:09] Database connected successfully
+[2025-08-12 18:34:09] Tables created/verified successfully
+[2025-08-12 18:34:09] Action requested: getCustomerDetails
+[2025-08-12 18:34:09] Customer details fetched for: 4
+[2025-08-12 18:34:09] Admin API execution completed
+[2025-08-12 18:34:09] Admin API called
+[2025-08-12 18:34:09] Database connected successfully
+[2025-08-12 18:34:09] Tables created/verified successfully
+[2025-08-12 18:34:09] Action requested: getCustomerDetails
+[2025-08-12 18:34:09] Customer details fetched for: 3
+[2025-08-12 18:34:09] Admin API execution completed
+[2025-08-12 18:34:09] Admin API called
+[2025-08-12 18:34:09] Database connected successfully
+[2025-08-12 18:34:09] Tables created/verified successfully
+[2025-08-12 18:34:09] Action requested: getCustomerDetails
+[2025-08-12 18:34:09] Customer details fetched for: 2
+[2025-08-12 18:34:09] Admin API execution completed
+[2025-08-12 18:34:09] Admin API called
+[2025-08-12 18:34:09] Database connected successfully
+[2025-08-12 18:34:09] Tables created/verified successfully
+[2025-08-12 18:34:09] Action requested: getCustomerDetails
+[2025-08-12 18:34:09] Customer details fetched for: 1
+[2025-08-12 18:34:09] Admin API execution completed
+[2025-08-12 18:34:17] Admin API called
+[2025-08-12 18:34:17] Database connected successfully
+[2025-08-12 18:34:17] Tables created/verified successfully
+[2025-08-12 18:34:17] Action requested: getOrdersManagement
+[2025-08-12 18:34:17] Orders management fetched: 8
+[2025-08-12 18:34:17] Admin API execution completed
+[2025-08-12 18:35:17] Admin API called
+[2025-08-12 18:35:17] Database connected successfully
+[2025-08-12 18:35:17] Tables created/verified successfully
+[2025-08-12 18:35:17] Action requested: getCustomers
+[2025-08-12 18:35:17] Customers fetched: 7
+[2025-08-12 18:35:17] Admin API execution completed
+[2025-08-12 18:35:17] Admin API called
+[2025-08-12 18:35:17] Database connected successfully
+[2025-08-12 18:35:17] Tables created/verified successfully
+[2025-08-12 18:35:17] Action requested: getCustomerDetails
+[2025-08-12 18:35:17] Customer details fetched for: 7
+[2025-08-12 18:35:17] Admin API execution completed
+[2025-08-12 18:35:17] Admin API called
+[2025-08-12 18:35:17] Database connected successfully
+[2025-08-12 18:35:17] Tables created/verified successfully
+[2025-08-12 18:35:17] Action requested: getCustomerDetails
+[2025-08-12 18:35:17] Customer details fetched for: 6
+[2025-08-12 18:35:17] Admin API execution completed
+[2025-08-12 18:35:17] Admin API called
+[2025-08-12 18:35:17] Database connected successfully
+[2025-08-12 18:35:17] Tables created/verified successfully
+[2025-08-12 18:35:17] Action requested: getCustomerDetails
+[2025-08-12 18:35:17] Customer details fetched for: 5
+[2025-08-12 18:35:17] Admin API execution completed
+[2025-08-12 18:35:17] Admin API called
+[2025-08-12 18:35:17] Database connected successfully
+[2025-08-12 18:35:17] Tables created/verified successfully
+[2025-08-12 18:35:17] Action requested: getCustomerDetails
+[2025-08-12 18:35:17] Customer details fetched for: 4
+[2025-08-12 18:35:17] Admin API execution completed
+[2025-08-12 18:35:17] Admin API called
+[2025-08-12 18:35:17] Database connected successfully
+[2025-08-12 18:35:17] Tables created/verified successfully
+[2025-08-12 18:35:17] Action requested: getCustomerDetails
+[2025-08-12 18:35:17] Customer details fetched for: 3
+[2025-08-12 18:35:17] Admin API execution completed
+[2025-08-12 18:35:17] Admin API called
+[2025-08-12 18:35:17] Database connected successfully
+[2025-08-12 18:35:17] Tables created/verified successfully
+[2025-08-12 18:35:17] Action requested: getCustomerDetails
+[2025-08-12 18:35:17] Customer details fetched for: 2
+[2025-08-12 18:35:17] Admin API execution completed
+[2025-08-12 18:35:17] Admin API called
+[2025-08-12 18:35:17] Database connected successfully
+[2025-08-12 18:35:17] Tables created/verified successfully
+[2025-08-12 18:35:17] Action requested: getCustomerDetails
+[2025-08-12 18:35:17] Customer details fetched for: 1
+[2025-08-12 18:35:17] Admin API execution completed
+[2025-08-12 18:35:42] Admin API called
+[2025-08-12 18:35:42] Database connected successfully
+[2025-08-12 18:35:42] Tables created/verified successfully
+[2025-08-12 18:35:42] Action requested: getAnalytics
+[2025-08-12 18:35:42] Analytics fetched for period: month
+[2025-08-12 18:35:42] Admin API execution completed
+[2025-08-12 18:35:47] Admin API called
+[2025-08-12 18:35:47] Database connected successfully
+[2025-08-12 18:35:47] Tables created/verified successfully
+[2025-08-12 18:35:47] Action requested: getDashboardStats
+[2025-08-12 18:35:47] Dashboard stats calculated successfully
+[2025-08-12 18:35:47] Admin API execution completed
+[2025-08-12 18:35:47] Admin API called
+[2025-08-12 18:35:47] Database connected successfully
+[2025-08-12 18:35:47] Tables created/verified successfully
+[2025-08-12 18:35:47] Action requested: getRecentOrders
+[2025-08-12 18:35:48] Recent orders fetched: 8
+[2025-08-12 18:35:48] Admin API execution completed
+[2025-08-12 18:35:48] Admin API called
+[2025-08-12 18:35:48] Database connected successfully
+[2025-08-12 18:35:48] Tables created/verified successfully
+[2025-08-12 18:35:48] Action requested: getPopularItems
+[2025-08-12 18:35:48] Popular items fetched: 10
+[2025-08-12 18:35:48] Admin API execution completed
+[2025-08-12 18:35:49] Admin API called
+[2025-08-12 18:35:49] Database connected successfully
+[2025-08-12 18:35:49] Tables created/verified successfully
+[2025-08-12 18:35:49] Action requested: getAnalytics
+[2025-08-12 18:35:49] Analytics fetched for period: month
+[2025-08-12 18:35:49] Admin API execution completed
+[2025-08-12 18:35:50] Admin API called
+[2025-08-12 18:35:50] Database connected successfully
+[2025-08-12 18:35:50] Tables created/verified successfully
+[2025-08-12 18:35:50] Action requested: getDashboardStats
+[2025-08-12 18:35:50] Dashboard stats calculated successfully
+[2025-08-12 18:35:50] Admin API execution completed
+[2025-08-12 18:35:50] Admin API called
+[2025-08-12 18:35:50] Database connected successfully
+[2025-08-12 18:35:50] Tables created/verified successfully
+[2025-08-12 18:35:50] Action requested: getRecentOrders
+[2025-08-12 18:35:50] Recent orders fetched: 8
+[2025-08-12 18:35:50] Admin API execution completed
+[2025-08-12 18:35:50] Admin API called
+[2025-08-12 18:35:50] Database connected successfully
+[2025-08-12 18:35:50] Tables created/verified successfully
+[2025-08-12 18:35:50] Action requested: getPopularItems
+[2025-08-12 18:35:50] Popular items fetched: 10
+[2025-08-12 18:35:50] Admin API execution completed
+[2025-08-12 18:44:53] Admin API called
+[2025-08-12 18:44:53] Database connected successfully
+[2025-08-12 18:44:53] Tables created/verified successfully
+[2025-08-12 18:44:53] Action requested: getRecentOrdersWithCustomerInfo
+[2025-08-12 18:44:53] Invalid action: getRecentOrdersWithCustomerInfo
+[2025-08-12 18:44:53] Admin API execution completed
+[2025-08-12 18:44:53] Admin API called
+[2025-08-12 18:44:53] Database connected successfully
+[2025-08-12 18:44:53] Tables created/verified successfully
+[2025-08-12 18:44:53] Action requested: getPopularItems
+[2025-08-12 18:44:53] Popular items fetched: 10
+[2025-08-12 18:44:53] Admin API execution completed
+[2025-08-12 18:44:53] Admin API called
+[2025-08-12 18:44:53] Database connected successfully
+[2025-08-12 18:44:53] Tables created/verified successfully
+[2025-08-12 18:44:53] Action requested: getDashboardStats
+[2025-08-12 18:44:53] Dashboard stats calculated successfully
+[2025-08-12 18:44:53] Admin API execution completed
+[2025-08-12 18:44:53] Admin API called
+[2025-08-12 18:44:53] Database connected successfully
+[2025-08-12 18:44:53] Tables created/verified successfully
+[2025-08-12 18:44:53] Action requested: getMenuItems
+[2025-08-12 18:44:53] Menu items fetched: 9
+[2025-08-12 18:44:53] Admin API execution completed
+[2025-08-12 18:45:02] Admin API called
+[2025-08-12 18:45:02] Database connected successfully
+[2025-08-12 18:45:02] Tables created/verified successfully
+[2025-08-12 18:45:02] Action requested: getOrdersWithFullCustomerInfo
+[2025-08-12 18:45:02] Invalid action: getOrdersWithFullCustomerInfo
+[2025-08-12 18:45:02] Admin API execution completed
+[2025-08-12 18:45:03] Admin API called
+[2025-08-12 18:45:03] Database connected successfully
+[2025-08-12 18:45:03] Tables created/verified successfully
+[2025-08-12 18:45:03] Action requested: getMenuItems
+[2025-08-12 18:45:03] Menu items fetched: 9
+[2025-08-12 18:45:03] Admin API execution completed
+[2025-08-12 18:45:04] Admin API called
+[2025-08-12 18:45:04] Database connected successfully
+[2025-08-12 18:45:04] Tables created/verified successfully
+[2025-08-12 18:45:04] Action requested: getCustomersWithOrderStatus
+[2025-08-12 18:45:04] Invalid action: getCustomersWithOrderStatus
+[2025-08-12 18:45:04] Admin API execution completed
+[2025-08-12 18:45:04] Admin API called
+[2025-08-12 18:45:04] Database connected successfully
+[2025-08-12 18:45:04] Tables created/verified successfully
+[2025-08-12 18:45:04] Action requested: getAnalytics
+[2025-08-12 18:45:04] Analytics fetched for period: month
+[2025-08-12 18:45:04] Admin API execution completed
+[2025-08-12 18:45:06] Admin API called
+[2025-08-12 18:45:06] Database connected successfully
+[2025-08-12 18:45:06] Tables created/verified successfully
+[2025-08-12 18:45:06] Action requested: getCustomersWithOrderStatus
+[2025-08-12 18:45:06] Invalid action: getCustomersWithOrderStatus
+[2025-08-12 18:45:06] Admin API execution completed
+[2025-08-12 18:45:07] Admin API called
+[2025-08-12 18:45:07] Database connected successfully
+[2025-08-12 18:45:07] Tables created/verified successfully
+[2025-08-12 18:45:07] Action requested: getMenuItems
+[2025-08-12 18:45:07] Menu items fetched: 9
+[2025-08-12 18:45:07] Admin API execution completed
+[2025-08-12 18:45:07] Admin API called
+[2025-08-12 18:45:07] Database connected successfully
+[2025-08-12 18:45:07] Tables created/verified successfully
+[2025-08-12 18:45:07] Action requested: getOrdersWithFullCustomerInfo
+[2025-08-12 18:45:07] Invalid action: getOrdersWithFullCustomerInfo
+[2025-08-12 18:45:07] Admin API execution completed
+[2025-08-12 18:45:07] Admin API called
+[2025-08-12 18:45:07] Database connected successfully
+[2025-08-12 18:45:07] Tables created/verified successfully
+[2025-08-12 18:45:07] Action requested: getDashboardStats
+[2025-08-12 18:45:07] Dashboard stats calculated successfully
+[2025-08-12 18:45:07] Admin API execution completed
+[2025-08-12 18:45:07] Admin API called
+[2025-08-12 18:45:07] Database connected successfully
+[2025-08-12 18:45:07] Tables created/verified successfully
+[2025-08-12 18:45:07] Action requested: getRecentOrdersWithCustomerInfo
+[2025-08-12 18:45:07] Invalid action: getRecentOrdersWithCustomerInfo
+[2025-08-12 18:45:07] Admin API execution completed
+[2025-08-12 18:45:07] Admin API called
+[2025-08-12 18:45:07] Database connected successfully
+[2025-08-12 18:45:07] Tables created/verified successfully
+[2025-08-12 18:45:07] Action requested: getPopularItems
+[2025-08-12 18:45:07] Popular items fetched: 10
+[2025-08-12 18:45:07] Admin API execution completed
+[2025-08-12 18:45:11] Admin API called
+[2025-08-12 18:45:11] Database connected successfully
+[2025-08-12 18:45:11] Tables created/verified successfully
+[2025-08-12 18:45:11] Action requested: getDashboardStats
+[2025-08-12 18:45:11] Dashboard stats calculated successfully
+[2025-08-12 18:45:11] Admin API execution completed
+[2025-08-12 18:45:11] Admin API called
+[2025-08-12 18:45:11] Database connected successfully
+[2025-08-12 18:45:11] Tables created/verified successfully
+[2025-08-12 18:45:11] Action requested: getRecentOrdersWithCustomerInfo
+[2025-08-12 18:45:11] Invalid action: getRecentOrdersWithCustomerInfo
+[2025-08-12 18:45:11] Admin API execution completed
+[2025-08-12 18:45:11] Admin API called
+[2025-08-12 18:45:11] Database connected successfully
+[2025-08-12 18:45:11] Tables created/verified successfully
+[2025-08-12 18:45:11] Action requested: getPopularItems
+[2025-08-12 18:45:11] Popular items fetched: 10
+[2025-08-12 18:45:11] Admin API execution completed
+[2025-08-12 18:45:11] Admin API called
+[2025-08-12 18:45:11] Database connected successfully
+[2025-08-12 18:45:11] Tables created/verified successfully
+[2025-08-12 18:45:11] Action requested: getMenuItems
+[2025-08-12 18:45:11] Menu items fetched: 9
+[2025-08-12 18:45:11] Admin API execution completed
+[2025-08-12 18:45:24] Admin API called
+[2025-08-12 18:45:24] Database connected successfully
+[2025-08-12 18:45:24] Tables created/verified successfully
+[2025-08-12 18:45:24] Action requested: getOrdersWithFullCustomerInfo
+[2025-08-12 18:45:24] Invalid action: getOrdersWithFullCustomerInfo
+[2025-08-12 18:45:24] Admin API execution completed
+[2025-08-12 18:45:52] Admin API called
+[2025-08-12 18:45:52] Database connected successfully
+[2025-08-12 18:45:52] Tables created/verified successfully
+[2025-08-12 18:45:52] Action requested: getDashboardStats
+[2025-08-12 18:45:52] Dashboard stats calculated successfully
+[2025-08-12 18:45:52] Admin API execution completed
+[2025-08-12 18:45:52] Admin API called
+[2025-08-12 18:45:52] Database connected successfully
+[2025-08-12 18:45:52] Tables created/verified successfully
+[2025-08-12 18:45:52] Action requested: getRecentOrders
+[2025-08-12 18:45:52] Recent orders fetched: 9
+[2025-08-12 18:45:52] Admin API execution completed
+[2025-08-12 18:45:52] Admin API called
+[2025-08-12 18:45:52] Database connected successfully
+[2025-08-12 18:45:52] Tables created/verified successfully
+[2025-08-12 18:45:52] Action requested: getPopularItems
+[2025-08-12 18:45:52] Popular items fetched: 10
+[2025-08-12 18:45:52] Admin API execution completed
+[2025-08-12 18:45:52] Admin API called
+[2025-08-12 18:45:52] Database connected successfully
+[2025-08-12 18:45:52] Tables created/verified successfully
+[2025-08-12 18:45:52] Action requested: getMenuItems
+[2025-08-12 18:45:52] Menu items fetched: 9
+[2025-08-12 18:45:52] Admin API execution completed
+[2025-08-12 18:46:04] Admin API called
+[2025-08-12 18:46:04] Database connected successfully
+[2025-08-12 18:46:04] Tables created/verified successfully
+[2025-08-12 18:46:04] Action requested: getOrderDetails
+[2025-08-12 18:46:04] Order details fetched for: ORD-20250812-62FC15
+[2025-08-12 18:46:04] Admin API execution completed
+[2025-08-12 18:46:17] Admin API called
+[2025-08-12 18:46:17] Database connected successfully
+[2025-08-12 18:46:17] Tables created/verified successfully
+[2025-08-12 18:46:17] Action requested: getOrdersManagement
+[2025-08-12 18:46:17] Orders management fetched: 9
+[2025-08-12 18:46:17] Admin API execution completed
+[2025-08-12 18:49:07] Admin API called
+[2025-08-12 18:49:07] Database connected successfully
+[2025-08-12 18:49:07] Tables created/verified successfully
+[2025-08-12 18:49:07] Action requested: getMenuItems
+[2025-08-12 18:49:07] Menu items fetched: 9
+[2025-08-12 18:49:07] Admin API execution completed
+[2025-08-12 18:49:08] Admin API called
+[2025-08-12 18:49:08] Database connected successfully
+[2025-08-12 18:49:08] Tables created/verified successfully
+[2025-08-12 18:49:08] Action requested: getCustomers
+[2025-08-12 18:49:08] Customers fetched: 8
+[2025-08-12 18:49:08] Admin API execution completed
+[2025-08-12 18:49:08] Admin API called
+[2025-08-12 18:49:08] Database connected successfully
+[2025-08-12 18:49:08] Tables created/verified successfully
+[2025-08-12 18:49:08] Action requested: getCustomerDetails
+[2025-08-12 18:49:08] Customer details fetched for: 8
+[2025-08-12 18:49:08] Admin API execution completed
+[2025-08-12 18:49:08] Admin API called
+[2025-08-12 18:49:08] Database connected successfully
+[2025-08-12 18:49:08] Tables created/verified successfully
+[2025-08-12 18:49:08] Action requested: getCustomerDetails
+[2025-08-12 18:49:08] Customer details fetched for: 7
+[2025-08-12 18:49:08] Admin API execution completed
+[2025-08-12 18:49:08] Admin API called
+[2025-08-12 18:49:08] Database connected successfully
+[2025-08-12 18:49:08] Tables created/verified successfully
+[2025-08-12 18:49:08] Action requested: getCustomerDetails
+[2025-08-12 18:49:08] Customer details fetched for: 6
+[2025-08-12 18:49:08] Admin API execution completed
+[2025-08-12 18:49:08] Admin API called
+[2025-08-12 18:49:08] Database connected successfully
+[2025-08-12 18:49:08] Tables created/verified successfully
+[2025-08-12 18:49:08] Action requested: getCustomerDetails
+[2025-08-12 18:49:08] Customer details fetched for: 5
+[2025-08-12 18:49:08] Admin API execution completed
+[2025-08-12 18:49:08] Admin API called
+[2025-08-12 18:49:08] Database connected successfully
+[2025-08-12 18:49:08] Tables created/verified successfully
+[2025-08-12 18:49:08] Action requested: getCustomerDetails
+[2025-08-12 18:49:08] Customer details fetched for: 3
+[2025-08-12 18:49:08] Admin API execution completed
+[2025-08-12 18:49:08] Admin API called
+[2025-08-12 18:49:08] Database connected successfully
+[2025-08-12 18:49:08] Tables created/verified successfully
+[2025-08-12 18:49:08] Action requested: getCustomerDetails
+[2025-08-12 18:49:08] Customer details fetched for: 2
+[2025-08-12 18:49:08] Admin API execution completed
+[2025-08-12 18:49:08] Admin API called
+[2025-08-12 18:49:08] Database connected successfully
+[2025-08-12 18:49:08] Tables created/verified successfully
+[2025-08-12 18:49:08] Action requested: getCustomerDetails
+[2025-08-12 18:49:08] Customer details fetched for: 4
+[2025-08-12 18:49:08] Admin API execution completed
+[2025-08-12 18:49:08] Admin API called
+[2025-08-12 18:49:08] Database connected successfully
+[2025-08-12 18:49:08] Tables created/verified successfully
+[2025-08-12 18:49:08] Action requested: getCustomerDetails
+[2025-08-12 18:49:08] Customer details fetched for: 1
+[2025-08-12 18:49:08] Admin API execution completed
+[2025-08-12 18:49:17] Admin API called
+[2025-08-12 18:49:17] Database connected successfully
+[2025-08-12 18:49:17] Tables created/verified successfully
+[2025-08-12 18:49:17] Action requested: getCustomerDetails
+[2025-08-12 18:49:17] Customer details fetched for: 2
+[2025-08-12 18:49:17] Admin API execution completed
+[2025-08-12 18:49:26] Admin API called
+[2025-08-12 18:49:26] Database connected successfully
+[2025-08-12 18:49:26] Tables created/verified successfully
+[2025-08-12 18:49:26] Action requested: getAnalytics
+[2025-08-12 18:49:26] Analytics fetched for period: month
+[2025-08-12 18:49:26] Admin API execution completed
+[2025-08-12 18:54:06] Admin API called
+[2025-08-12 18:54:06] Database connected successfully
+[2025-08-12 18:54:06] Tables created/verified successfully
+[2025-08-12 18:54:06] Action requested: getRecentOrders
+[2025-08-12 18:54:06] Recent orders fetched: 9
+[2025-08-12 18:54:06] Admin API execution completed
+[2025-08-12 18:54:06] Admin API called
+[2025-08-12 18:54:06] Database connected successfully
+[2025-08-12 18:54:06] Tables created/verified successfully
+[2025-08-12 18:54:06] Action requested: getDashboardStats
+[2025-08-12 18:54:06] Dashboard stats calculated successfully
+[2025-08-12 18:54:06] Admin API execution completed
+[2025-08-12 18:54:06] Admin API called
+[2025-08-12 18:54:06] Database connected successfully
+[2025-08-12 18:54:06] Tables created/verified successfully
+[2025-08-12 18:54:06] Action requested: getPopularItems
+[2025-08-12 18:54:06] Popular items fetched: 10
+[2025-08-12 18:54:06] Admin API execution completed
+[2025-08-12 18:54:06] Admin API called
+[2025-08-12 18:54:06] Database connected successfully
+[2025-08-12 18:54:06] Tables created/verified successfully
+[2025-08-12 18:54:06] Action requested: getMenuItems
+[2025-08-12 18:54:06] Menu items fetched: 9
+[2025-08-12 18:54:06] Admin API execution completed
+[2025-08-12 18:54:18] Admin API called
+[2025-08-12 18:54:18] Database connected successfully
+[2025-08-12 18:54:18] Tables created/verified successfully
+[2025-08-12 18:54:18] Action requested: getOrdersManagement
+[2025-08-12 18:54:18] Orders management fetched: 9
+[2025-08-12 18:54:18] Admin API execution completed
+[2025-08-12 18:54:33] Admin API called
+[2025-08-12 18:54:33] Database connected successfully
+[2025-08-12 18:54:33] Tables created/verified successfully
+[2025-08-12 18:54:33] Action requested: getMenuItems
+[2025-08-12 18:54:33] Menu items fetched: 9
+[2025-08-12 18:54:33] Admin API execution completed
+[2025-08-12 18:54:34] Admin API called
+[2025-08-12 18:54:34] Database connected successfully
+[2025-08-12 18:54:34] Tables created/verified successfully
+[2025-08-12 18:54:34] Action requested: getCustomers
+[2025-08-12 18:54:34] Customers fetched: 8
+[2025-08-12 18:54:34] Admin API execution completed
+[2025-08-12 18:54:34] Admin API called
+[2025-08-12 18:54:34] Database connected successfully
+[2025-08-12 18:54:34] Tables created/verified successfully
+[2025-08-12 18:54:34] Action requested: getCustomerDetails
+[2025-08-12 18:54:34] Customer details fetched for: 8
+[2025-08-12 18:54:34] Admin API execution completed
+[2025-08-12 18:54:34] Admin API called
+[2025-08-12 18:54:34] Database connected successfully
+[2025-08-12 18:54:34] Tables created/verified successfully
+[2025-08-12 18:54:34] Action requested: getCustomerDetails
+[2025-08-12 18:54:34] Customer details fetched for: 7
+[2025-08-12 18:54:34] Admin API execution completed
+[2025-08-12 18:54:34] Admin API called
+[2025-08-12 18:54:34] Database connected successfully
+[2025-08-12 18:54:34] Tables created/verified successfully
+[2025-08-12 18:54:34] Action requested: getCustomerDetails
+[2025-08-12 18:54:34] Customer details fetched for: 6
+[2025-08-12 18:54:34] Admin API execution completed
+[2025-08-12 18:54:34] Admin API called
+[2025-08-12 18:54:34] Database connected successfully
+[2025-08-12 18:54:34] Tables created/verified successfully
+[2025-08-12 18:54:34] Action requested: getCustomerDetails
+[2025-08-12 18:54:34] Customer details fetched for: 4
+[2025-08-12 18:54:34] Admin API execution completed
+[2025-08-12 18:54:34] Admin API called
+[2025-08-12 18:54:34] Database connected successfully
+[2025-08-12 18:54:34] Tables created/verified successfully
+[2025-08-12 18:54:34] Action requested: getCustomerDetails
+[2025-08-12 18:54:34] Customer details fetched for: 5
+[2025-08-12 18:54:34] Admin API execution completed
+[2025-08-12 18:54:34] Admin API called
+[2025-08-12 18:54:34] Database connected successfully
+[2025-08-12 18:54:34] Tables created/verified successfully
+[2025-08-12 18:54:34] Action requested: getCustomerDetails
+[2025-08-12 18:54:34] Customer details fetched for: 3
+[2025-08-12 18:54:34] Admin API execution completed
+[2025-08-12 18:54:34] Admin API called
+[2025-08-12 18:54:34] Database connected successfully
+[2025-08-12 18:54:34] Tables created/verified successfully
+[2025-08-12 18:54:34] Action requested: getCustomerDetails
+[2025-08-12 18:54:34] Customer details fetched for: 2
+[2025-08-12 18:54:34] Admin API execution completed
+[2025-08-12 18:54:34] Admin API called
+[2025-08-12 18:54:34] Database connected successfully
+[2025-08-12 18:54:34] Tables created/verified successfully
+[2025-08-12 18:54:34] Action requested: getCustomerDetails
+[2025-08-12 18:54:34] Customer details fetched for: 1
+[2025-08-12 18:54:34] Admin API execution completed
+[2025-08-12 18:54:40] Admin API called
+[2025-08-12 18:54:40] Database connected successfully
+[2025-08-12 18:54:40] Tables created/verified successfully
+[2025-08-12 18:54:40] Action requested: getAnalytics
+[2025-08-12 18:54:40] Analytics fetched for period: month
+[2025-08-12 18:54:40] Admin API execution completed
+[2025-08-12 18:54:42] Admin API called
+[2025-08-12 18:54:42] Database connected successfully
+[2025-08-12 18:54:42] Tables created/verified successfully
+[2025-08-12 18:54:42] Action requested: getRecentOrders
+[2025-08-12 18:54:42] Recent orders fetched: 9
+[2025-08-12 18:54:42] Admin API execution completed
+[2025-08-12 18:54:42] Admin API called
+[2025-08-12 18:54:42] Database connected successfully
+[2025-08-12 18:54:42] Tables created/verified successfully
+[2025-08-12 18:54:42] Action requested: getPopularItems
+[2025-08-12 18:54:42] Popular items fetched: 10
+[2025-08-12 18:54:42] Admin API execution completed
+[2025-08-12 18:54:42] Admin API called
+[2025-08-12 18:54:42] Database connected successfully
+[2025-08-12 18:54:42] Tables created/verified successfully
+[2025-08-12 18:54:42] Action requested: getDashboardStats
+[2025-08-12 18:54:42] Dashboard stats calculated successfully
+[2025-08-12 18:54:42] Admin API execution completed
+[2025-08-12 19:05:49] Admin API called
+[2025-08-12 19:05:49] Database connected successfully
+[2025-08-12 19:05:49] Tables created/verified successfully
+[2025-08-12 19:05:49] Action requested: getRecentOrdersWithCustomerInfo
+[2025-08-12 19:05:49] Invalid action: getRecentOrdersWithCustomerInfo
+[2025-08-12 19:05:49] Admin API execution completed
+[2025-08-12 19:05:49] Admin API called
+[2025-08-12 19:05:49] Database connected successfully
+[2025-08-12 19:05:49] Tables created/verified successfully
+[2025-08-12 19:05:49] Action requested: getDashboardStats
+[2025-08-12 19:05:49] Dashboard stats calculated successfully
+[2025-08-12 19:05:49] Admin API execution completed
+[2025-08-12 19:05:49] Admin API called
+[2025-08-12 19:05:49] Database connected successfully
+[2025-08-12 19:05:49] Tables created/verified successfully
+[2025-08-12 19:05:49] Action requested: getPopularItems
+[2025-08-12 19:05:49] Popular items fetched: 10
+[2025-08-12 19:05:49] Admin API execution completed
+[2025-08-12 19:05:49] Admin API called
+[2025-08-12 19:05:49] Database connected successfully
+[2025-08-12 19:05:49] Tables created/verified successfully
+[2025-08-12 19:05:49] Action requested: getMenuItems
+[2025-08-12 19:05:49] Menu items fetched: 9
+[2025-08-12 19:05:49] Admin API execution completed
+[2025-08-12 19:05:49] Admin API called
+[2025-08-12 19:05:49] Database connected successfully
+[2025-08-12 19:05:49] Tables created/verified successfully
+[2025-08-12 19:05:49] Action requested: getRecentOrders
+[2025-08-12 19:05:50] Recent orders fetched: 9
+[2025-08-12 19:05:50] Admin API execution completed
+[2025-08-12 19:06:04] Admin API called
+[2025-08-12 19:06:04] Database connected successfully
+[2025-08-12 19:06:04] Tables created/verified successfully
+[2025-08-12 19:06:04] Action requested: getOrdersWithCustomerInfo
+[2025-08-12 19:06:04] Invalid action: getOrdersWithCustomerInfo
+[2025-08-12 19:06:04] Admin API execution completed
+[2025-08-12 19:06:04] Admin API called
+[2025-08-12 19:06:04] Database connected successfully
+[2025-08-12 19:06:04] Tables created/verified successfully
+[2025-08-12 19:06:04] Action requested: getOrdersManagement
+[2025-08-12 19:06:04] Orders management fetched: 9
+[2025-08-12 19:06:04] Admin API execution completed
+[2025-08-12 19:06:16] Admin API called
+[2025-08-12 19:06:16] Database connected successfully
+[2025-08-12 19:06:16] Tables created/verified successfully
+[2025-08-12 19:06:16] Action requested: getMenuItems
+[2025-08-12 19:06:16] Menu items fetched: 9
+[2025-08-12 19:06:16] Admin API execution completed
+[2025-08-12 19:06:18] Admin API called
+[2025-08-12 19:06:18] Database connected successfully
+[2025-08-12 19:06:18] Tables created/verified successfully
+[2025-08-12 19:06:18] Action requested: getCustomersFromOrderInfo
+[2025-08-12 19:06:18] Invalid action: getCustomersFromOrderInfo
+[2025-08-12 19:06:18] Admin API execution completed
+[2025-08-12 19:06:18] Admin API called
+[2025-08-12 19:06:18] Database connected successfully
+[2025-08-12 19:06:18] Tables created/verified successfully
+[2025-08-12 19:06:18] Action requested: getCustomers
+[2025-08-12 19:06:18] Customers fetched: 8
+[2025-08-12 19:06:18] Admin API execution completed
+[2025-08-12 19:06:18] Admin API called
+[2025-08-12 19:06:18] Database connected successfully
+[2025-08-12 19:06:18] Tables created/verified successfully
+[2025-08-12 19:06:18] Action requested: getCustomerOrderStatus
+[2025-08-12 19:06:18] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:06:18] Admin API execution completed
+[2025-08-12 19:06:18] Admin API called
+[2025-08-12 19:06:18] Database connected successfully
+[2025-08-12 19:06:18] Tables created/verified successfully
+[2025-08-12 19:06:18] Action requested: getCustomerOrderStatus
+[2025-08-12 19:06:18] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:06:18] Admin API execution completed
+[2025-08-12 19:06:18] Admin API called
+[2025-08-12 19:06:18] Database connected successfully
+[2025-08-12 19:06:18] Tables created/verified successfully
+[2025-08-12 19:06:18] Action requested: getCustomerOrderStatus
+[2025-08-12 19:06:18] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:06:18] Admin API execution completed
+[2025-08-12 19:06:18] Admin API called
+[2025-08-12 19:06:18] Database connected successfully
+[2025-08-12 19:06:18] Tables created/verified successfully
+[2025-08-12 19:06:18] Action requested: getCustomerOrderStatus
+[2025-08-12 19:06:18] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:06:18] Admin API execution completed
+[2025-08-12 19:06:18] Admin API called
+[2025-08-12 19:06:18] Database connected successfully
+[2025-08-12 19:06:18] Tables created/verified successfully
+[2025-08-12 19:06:18] Action requested: getCustomerOrderStatus
+[2025-08-12 19:06:18] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:06:18] Admin API execution completed
+[2025-08-12 19:06:18] Admin API called
+[2025-08-12 19:06:18] Database connected successfully
+[2025-08-12 19:06:18] Tables created/verified successfully
+[2025-08-12 19:06:18] Action requested: getCustomerOrderStatus
+[2025-08-12 19:06:18] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:06:18] Admin API execution completed
+[2025-08-12 19:06:18] Admin API called
+[2025-08-12 19:06:18] Database connected successfully
+[2025-08-12 19:06:18] Tables created/verified successfully
+[2025-08-12 19:06:18] Action requested: getCustomerOrderStatus
+[2025-08-12 19:06:18] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:06:18] Admin API execution completed
+[2025-08-12 19:06:18] Admin API called
+[2025-08-12 19:06:18] Database connected successfully
+[2025-08-12 19:06:18] Tables created/verified successfully
+[2025-08-12 19:06:18] Action requested: getCustomerOrderStatus
+[2025-08-12 19:06:18] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:06:18] Admin API execution completed
+[2025-08-12 19:06:40] Admin API called
+[2025-08-12 19:06:40] Database connected successfully
+[2025-08-12 19:06:40] Tables created/verified successfully
+[2025-08-12 19:06:40] Action requested: getCustomerOrderDetails
+[2025-08-12 19:06:40] Invalid action: getCustomerOrderDetails
+[2025-08-12 19:06:40] Admin API execution completed
+[2025-08-12 19:06:42] Admin API called
+[2025-08-12 19:06:42] Database connected successfully
+[2025-08-12 19:06:42] Tables created/verified successfully
+[2025-08-12 19:06:42] Action requested: getCustomerOrderDetails
+[2025-08-12 19:06:42] Invalid action: getCustomerOrderDetails
+[2025-08-12 19:06:42] Admin API execution completed
+[2025-08-12 19:06:43] Admin API called
+[2025-08-12 19:06:43] Database connected successfully
+[2025-08-12 19:06:43] Tables created/verified successfully
+[2025-08-12 19:06:43] Action requested: getCustomerOrderDetails
+[2025-08-12 19:06:43] Invalid action: getCustomerOrderDetails
+[2025-08-12 19:06:43] Admin API execution completed
+[2025-08-12 19:06:43] Admin API called
+[2025-08-12 19:06:43] Database connected successfully
+[2025-08-12 19:06:43] Tables created/verified successfully
+[2025-08-12 19:06:43] Action requested: getCustomerOrderDetails
+[2025-08-12 19:06:43] Invalid action: getCustomerOrderDetails
+[2025-08-12 19:06:43] Admin API execution completed
+[2025-08-12 19:06:43] Admin API called
+[2025-08-12 19:06:43] Database connected successfully
+[2025-08-12 19:06:43] Tables created/verified successfully
+[2025-08-12 19:06:43] Action requested: getCustomerOrderDetails
+[2025-08-12 19:06:43] Invalid action: getCustomerOrderDetails
+[2025-08-12 19:06:43] Admin API execution completed
+[2025-08-12 19:06:43] Admin API called
+[2025-08-12 19:06:43] Database connected successfully
+[2025-08-12 19:06:43] Tables created/verified successfully
+[2025-08-12 19:06:43] Action requested: getCustomerOrderDetails
+[2025-08-12 19:06:43] Invalid action: getCustomerOrderDetails
+[2025-08-12 19:06:43] Admin API execution completed
+[2025-08-12 19:06:47] Admin API called
+[2025-08-12 19:06:47] Database connected successfully
+[2025-08-12 19:06:47] Tables created/verified successfully
+[2025-08-12 19:06:47] Action requested: getCustomerOrderDetails
+[2025-08-12 19:06:47] Invalid action: getCustomerOrderDetails
+[2025-08-12 19:06:47] Admin API execution completed
+[2025-08-12 19:06:49] Admin API called
+[2025-08-12 19:06:49] Database connected successfully
+[2025-08-12 19:06:49] Tables created/verified successfully
+[2025-08-12 19:06:49] Action requested: getOrdersWithCustomerInfo
+[2025-08-12 19:06:49] Invalid action: getOrdersWithCustomerInfo
+[2025-08-12 19:06:49] Admin API execution completed
+[2025-08-12 19:06:49] Admin API called
+[2025-08-12 19:06:49] Database connected successfully
+[2025-08-12 19:06:49] Tables created/verified successfully
+[2025-08-12 19:06:49] Action requested: getOrdersManagement
+[2025-08-12 19:06:49] Orders management fetched: 9
+[2025-08-12 19:06:49] Admin API execution completed
+[2025-08-12 19:06:51] Admin API called
+[2025-08-12 19:06:51] Database connected successfully
+[2025-08-12 19:06:51] Tables created/verified successfully
+[2025-08-12 19:06:51] Action requested: getOrderDetailsComplete
+[2025-08-12 19:06:51] Invalid action: getOrderDetailsComplete
+[2025-08-12 19:06:51] Admin API execution completed
+[2025-08-12 19:06:51] Admin API called
+[2025-08-12 19:06:51] Database connected successfully
+[2025-08-12 19:06:51] Tables created/verified successfully
+[2025-08-12 19:06:51] Action requested: getOrderDetails
+[2025-08-12 19:06:51] Order details fetched for: ORD-20250812-3B8FC0
+[2025-08-12 19:06:51] Admin API execution completed
+[2025-08-12 19:06:55] Admin API called
+[2025-08-12 19:06:55] Database connected successfully
+[2025-08-12 19:06:55] Tables created/verified successfully
+[2025-08-12 19:06:55] Action requested: getRecentOrdersWithCustomerInfo
+[2025-08-12 19:06:55] Invalid action: getRecentOrdersWithCustomerInfo
+[2025-08-12 19:06:55] Admin API execution completed
+[2025-08-12 19:06:55] Admin API called
+[2025-08-12 19:06:55] Database connected successfully
+[2025-08-12 19:06:55] Tables created/verified successfully
+[2025-08-12 19:06:55] Action requested: getDashboardStats
+[2025-08-12 19:06:55] Dashboard stats calculated successfully
+[2025-08-12 19:06:55] Admin API execution completed
+[2025-08-12 19:06:55] Admin API called
+[2025-08-12 19:06:55] Database connected successfully
+[2025-08-12 19:06:55] Tables created/verified successfully
+[2025-08-12 19:06:55] Action requested: getPopularItems
+[2025-08-12 19:06:55] Popular items fetched: 10
+[2025-08-12 19:06:55] Admin API execution completed
+[2025-08-12 19:06:55] Admin API called
+[2025-08-12 19:06:55] Database connected successfully
+[2025-08-12 19:06:55] Tables created/verified successfully
+[2025-08-12 19:06:55] Action requested: getRecentOrders
+[2025-08-12 19:06:55] Recent orders fetched: 9
+[2025-08-12 19:06:55] Admin API execution completed
+[2025-08-12 19:06:57] Admin API called
+[2025-08-12 19:06:57] Database connected successfully
+[2025-08-12 19:06:57] Tables created/verified successfully
+[2025-08-12 19:06:57] Action requested: getOrderDetailsComplete
+[2025-08-12 19:06:57] Invalid action: getOrderDetailsComplete
+[2025-08-12 19:06:57] Admin API execution completed
+[2025-08-12 19:06:57] Admin API called
+[2025-08-12 19:06:57] Database connected successfully
+[2025-08-12 19:06:57] Tables created/verified successfully
+[2025-08-12 19:06:57] Action requested: getOrderDetails
+[2025-08-12 19:06:57] Order details fetched for: ORD-20250812-3B8FC0
+[2025-08-12 19:06:57] Admin API execution completed
+[2025-08-12 19:07:01] Admin API called
+[2025-08-12 19:07:01] Database connected successfully
+[2025-08-12 19:07:01] Tables created/verified successfully
+[2025-08-12 19:07:01] Action requested: getMenuItems
+[2025-08-12 19:07:01] Menu items fetched: 9
+[2025-08-12 19:07:01] Admin API execution completed
+[2025-08-12 19:07:01] Admin API called
+[2025-08-12 19:07:01] Database connected successfully
+[2025-08-12 19:07:01] Tables created/verified successfully
+[2025-08-12 19:07:01] Action requested: getCustomersFromOrderInfo
+[2025-08-12 19:07:01] Invalid action: getCustomersFromOrderInfo
+[2025-08-12 19:07:01] Admin API execution completed
+[2025-08-12 19:07:01] Admin API called
+[2025-08-12 19:07:01] Database connected successfully
+[2025-08-12 19:07:01] Tables created/verified successfully
+[2025-08-12 19:07:01] Action requested: getCustomers
+[2025-08-12 19:07:01] Customers fetched: 8
+[2025-08-12 19:07:01] Admin API execution completed
+[2025-08-12 19:07:01] Admin API called
+[2025-08-12 19:07:01] Database connected successfully
+[2025-08-12 19:07:01] Tables created/verified successfully
+[2025-08-12 19:07:01] Action requested: getCustomerOrderStatus
+[2025-08-12 19:07:01] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:07:01] Admin API execution completed
+[2025-08-12 19:07:01] Admin API called
+[2025-08-12 19:07:01] Database connected successfully
+[2025-08-12 19:07:01] Tables created/verified successfully
+[2025-08-12 19:07:01] Action requested: getCustomerOrderStatus
+[2025-08-12 19:07:01] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:07:01] Admin API execution completed
+[2025-08-12 19:07:01] Admin API called
+[2025-08-12 19:07:01] Database connected successfully
+[2025-08-12 19:07:01] Tables created/verified successfully
+[2025-08-12 19:07:01] Action requested: getCustomerOrderStatus
+[2025-08-12 19:07:01] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:07:01] Admin API execution completed
+[2025-08-12 19:07:01] Admin API called
+[2025-08-12 19:07:01] Database connected successfully
+[2025-08-12 19:07:01] Tables created/verified successfully
+[2025-08-12 19:07:01] Action requested: getCustomerOrderStatus
+[2025-08-12 19:07:01] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:07:01] Admin API execution completed
+[2025-08-12 19:07:01] Admin API called
+[2025-08-12 19:07:01] Database connected successfully
+[2025-08-12 19:07:01] Tables created/verified successfully
+[2025-08-12 19:07:01] Action requested: getCustomerOrderStatus
+[2025-08-12 19:07:01] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:07:01] Admin API execution completed
+[2025-08-12 19:07:01] Admin API called
+[2025-08-12 19:07:01] Database connected successfully
+[2025-08-12 19:07:01] Tables created/verified successfully
+[2025-08-12 19:07:01] Action requested: getCustomerOrderStatus
+[2025-08-12 19:07:01] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:07:01] Admin API execution completed
+[2025-08-12 19:07:01] Admin API called
+[2025-08-12 19:07:01] Database connected successfully
+[2025-08-12 19:07:01] Tables created/verified successfully
+[2025-08-12 19:07:01] Action requested: getCustomerOrderStatus
+[2025-08-12 19:07:01] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:07:01] Admin API execution completed
+[2025-08-12 19:07:01] Admin API called
+[2025-08-12 19:07:01] Database connected successfully
+[2025-08-12 19:07:01] Tables created/verified successfully
+[2025-08-12 19:07:01] Action requested: getCustomerOrderStatus
+[2025-08-12 19:07:01] Invalid action: getCustomerOrderStatus
+[2025-08-12 19:07:01] Admin API execution completed
+[2025-08-12 19:07:03] Admin API called
+[2025-08-12 19:07:03] Database connected successfully
+[2025-08-12 19:07:03] Tables created/verified successfully
+[2025-08-12 19:07:03] Action requested: getCustomerOrderDetails
+[2025-08-12 19:07:03] Invalid action: getCustomerOrderDetails
+[2025-08-12 19:07:03] Admin API execution completed
+[2025-08-12 19:07:57] Admin API called
+[2025-08-12 19:07:57] Database connected successfully
+[2025-08-12 19:07:57] Tables created/verified successfully
+[2025-08-12 19:07:57] Action requested: getRecentOrdersWithCustomerInfo
+[2025-08-12 19:07:57] Invalid action: getRecentOrdersWithCustomerInfo
+[2025-08-12 19:07:57] Admin API execution completed
+[2025-08-12 19:07:57] Admin API called
+[2025-08-12 19:07:57] Database connected successfully
+[2025-08-12 19:07:57] Tables created/verified successfully
+[2025-08-12 19:07:57] Action requested: getDashboardStats
+[2025-08-12 19:07:57] Dashboard stats calculated successfully
+[2025-08-12 19:07:57] Admin API execution completed
+[2025-08-12 19:07:57] Admin API called
+[2025-08-12 19:07:57] Database connected successfully
+[2025-08-12 19:07:57] Tables created/verified successfully
+[2025-08-12 19:07:57] Action requested: getPopularItems
+[2025-08-12 19:07:57] Popular items fetched: 10
+[2025-08-12 19:07:57] Admin API execution completed
+[2025-08-12 19:07:57] Admin API called
+[2025-08-12 19:07:57] Database connected successfully
+[2025-08-12 19:07:57] Tables created/verified successfully
+[2025-08-12 19:07:57] Action requested: getRecentOrders
+[2025-08-12 19:07:58] Recent orders fetched: 9
+[2025-08-12 19:07:58] Admin API execution completed
+[2025-08-12 19:42:39] Admin API called
+[2025-08-12 19:42:39] Database connected successfully
+[2025-08-12 19:42:39] Tables created/verified successfully
+[2025-08-12 19:42:39] Action requested: getDashboardStats
+[2025-08-12 19:42:39] Dashboard stats calculated successfully
+[2025-08-12 19:42:39] Admin API execution completed
+[2025-08-12 19:42:39] Admin API called
+[2025-08-12 19:42:39] Database connected successfully
+[2025-08-12 19:42:39] Tables created/verified successfully
+[2025-08-12 19:42:39] Action requested: getRecentOrders
+[2025-08-12 19:42:39] Recent orders fetched: 9
+[2025-08-12 19:42:39] Admin API execution completed
+[2025-08-12 19:42:39] Admin API called
+[2025-08-12 19:42:39] Database connected successfully
+[2025-08-12 19:42:39] Tables created/verified successfully
+[2025-08-12 19:42:39] Action requested: getPopularItems
+[2025-08-12 19:42:39] Popular items fetched: 10
+[2025-08-12 19:42:39] Admin API execution completed
+[2025-08-12 19:42:39] Admin API called
+[2025-08-12 19:42:39] Database connected successfully
+[2025-08-12 19:42:39] Tables created/verified successfully
+[2025-08-12 19:42:39] Action requested: getMenuItems
+[2025-08-12 19:42:39] Menu items fetched: 9
+[2025-08-12 19:42:39] Admin API execution completed
+[2025-08-12 19:42:53] Admin API called
+[2025-08-12 19:42:53] Database connected successfully
+[2025-08-12 19:42:53] Tables created/verified successfully
+[2025-08-12 19:42:53] Action requested: getOrdersManagement
+[2025-08-12 19:42:53] Orders management fetched: 9
+[2025-08-12 19:42:53] Admin API execution completed
+[2025-08-12 19:43:01] Admin API called
+[2025-08-12 19:43:01] Database connected successfully
+[2025-08-12 19:43:01] Tables created/verified successfully
+[2025-08-12 19:43:01] Action requested: getMenuItems
+[2025-08-12 19:43:01] Menu items fetched: 9
+[2025-08-12 19:43:01] Admin API execution completed
+[2025-08-12 19:43:05] Admin API called
+[2025-08-12 19:43:05] Database connected successfully
+[2025-08-12 19:43:05] Tables created/verified successfully
+[2025-08-12 19:43:05] Action requested: getCustomers
+[2025-08-12 19:43:05] Customers fetched: 8
+[2025-08-12 19:43:05] Admin API execution completed
+[2025-08-12 19:43:12] Admin API called
+[2025-08-12 19:43:12] Database connected successfully
+[2025-08-12 19:43:12] Tables created/verified successfully
+[2025-08-12 19:43:12] Action requested: getAnalytics
+[2025-08-12 19:43:12] Analytics fetched for period: month
+[2025-08-12 19:43:12] Admin API execution completed
+[2025-08-13 05:00:14] Admin API called
+[2025-08-13 05:00:14] Database connected successfully
+[2025-08-13 05:00:14] Tables created/verified successfully
+[2025-08-13 05:00:14] Action requested: getDashboardStats
+[2025-08-13 05:00:14] Dashboard stats calculated successfully
+[2025-08-13 05:00:14] Admin API execution completed
+[2025-08-13 05:00:15] Admin API called
+[2025-08-13 05:00:15] Database connected successfully
+[2025-08-13 05:00:15] Tables created/verified successfully
+[2025-08-13 05:00:15] Action requested: getRecentOrders
+[2025-08-13 05:00:15] Recent orders fetched: 9
+[2025-08-13 05:00:15] Admin API execution completed
+[2025-08-13 05:00:15] Admin API called
+[2025-08-13 05:00:15] Database connected successfully
+[2025-08-13 05:00:15] Tables created/verified successfully
+[2025-08-13 05:00:15] Action requested: getPopularItems
+[2025-08-13 05:00:15] Popular items fetched: 10
+[2025-08-13 05:00:15] Admin API execution completed
+[2025-08-13 05:00:15] Admin API called
+[2025-08-13 05:00:15] Database connected successfully
+[2025-08-13 05:00:15] Tables created/verified successfully
+[2025-08-13 05:00:15] Action requested: getMenuItems
+[2025-08-13 05:00:15] Menu items fetched: 9
+[2025-08-13 05:00:15] Admin API execution completed
+[2025-08-13 05:00:31] Admin API called
+[2025-08-13 05:00:31] Database connected successfully
+[2025-08-13 05:00:31] Tables created/verified successfully
+[2025-08-13 05:00:31] Action requested: getOrdersManagement
+[2025-08-13 05:00:31] Orders management fetched: 9
+[2025-08-13 05:00:31] Admin API execution completed
+[2025-08-13 05:00:32] Admin API called
+[2025-08-13 05:00:32] Database connected successfully
+[2025-08-13 05:00:32] Tables created/verified successfully
+[2025-08-13 05:00:32] Action requested: getOrdersManagement
+[2025-08-13 05:00:32] Orders management fetched: 9
+[2025-08-13 05:00:32] Admin API execution completed
+[2025-08-13 05:00:35] Admin API called
+[2025-08-13 05:00:35] Database connected successfully
+[2025-08-13 05:00:35] Tables created/verified successfully
+[2025-08-13 05:00:35] Action requested: getCustomers
+[2025-08-13 05:00:35] Customers fetched: 8
+[2025-08-13 05:00:35] Admin API execution completed
+[2025-08-13 05:00:38] Admin API called
+[2025-08-13 05:00:38] Database connected successfully
+[2025-08-13 05:00:38] Tables created/verified successfully
+[2025-08-13 05:00:38] Action requested: getAnalytics
+[2025-08-13 05:00:38] Analytics fetched for period: month
+[2025-08-13 05:00:38] Admin API execution completed
+[2025-08-13 05:02:15] Admin API called
+[2025-08-13 05:02:15] Database connected successfully
+[2025-08-13 05:02:15] Tables created/verified successfully
+[2025-08-13 05:02:15] Action requested: getRecentOrders
+[2025-08-13 05:02:15] Recent orders fetched: 9
+[2025-08-13 05:02:15] Admin API execution completed
+[2025-08-13 05:02:15] Admin API called
+[2025-08-13 05:02:15] Database connected successfully
+[2025-08-13 05:02:15] Tables created/verified successfully
+[2025-08-13 05:02:15] Action requested: getDashboardStats
+[2025-08-13 05:02:15] Dashboard stats calculated successfully
+[2025-08-13 05:02:15] Admin API execution completed
+[2025-08-13 05:02:15] Admin API called
+[2025-08-13 05:02:15] Database connected successfully
+[2025-08-13 05:02:15] Tables created/verified successfully
+[2025-08-13 05:02:15] Action requested: getPopularItems
+[2025-08-13 05:02:15] Popular items fetched: 10
+[2025-08-13 05:02:15] Admin API execution completed
+[2025-08-13 05:04:13] Admin API called
+[2025-08-13 05:04:13] Database connected successfully
+[2025-08-13 05:04:13] Tables created/verified successfully
+[2025-08-13 05:04:13] Action requested: getOrdersManagement
+[2025-08-13 05:04:13] Orders management fetched: 9
+[2025-08-13 05:04:13] Admin API execution completed
+[2025-08-13 05:05:50] Admin API called
+[2025-08-13 05:05:50] Database connected successfully
+[2025-08-13 05:05:50] Tables created/verified successfully
+[2025-08-13 05:05:50] Action requested: getCustomers
+[2025-08-13 05:05:51] Customers fetched: 8
+[2025-08-13 05:05:51] Admin API execution completed
+[2025-08-13 05:06:55] Admin API called
+[2025-08-13 05:06:55] Database connected successfully
+[2025-08-13 05:06:55] Tables created/verified successfully
+[2025-08-13 05:06:55] Action requested: getAnalytics
+[2025-08-13 05:06:55] Analytics fetched for period: month
+[2025-08-13 05:06:55] Admin API execution completed
+[2025-08-13 05:16:14] Admin API called
+[2025-08-13 05:16:14] Database connected successfully
+[2025-08-13 05:16:14] Tables created/verified successfully
+[2025-08-13 05:16:14] Action requested: getRecentOrdersWithDetails
+[2025-08-13 05:16:14] Invalid action: getRecentOrdersWithDetails
+[2025-08-13 05:16:14] Admin API execution completed
+[2025-08-13 05:16:14] Admin API called
+[2025-08-13 05:16:14] Database connected successfully
+[2025-08-13 05:16:14] Tables created/verified successfully
+[2025-08-13 05:16:14] Action requested: getDashboardStats
+[2025-08-13 05:16:14] Dashboard stats calculated successfully
+[2025-08-13 05:16:14] Admin API execution completed
+[2025-08-13 05:16:14] Admin API called
+[2025-08-13 05:16:14] Database connected successfully
+[2025-08-13 05:16:14] Tables created/verified successfully
+[2025-08-13 05:16:14] Action requested: getPopularItems
+[2025-08-13 05:16:14] Popular items fetched: 10
+[2025-08-13 05:16:14] Admin API execution completed
+[2025-08-13 05:16:14] Admin API called
+[2025-08-13 05:16:14] Database connected successfully
+[2025-08-13 05:16:14] Tables created/verified successfully
+[2025-08-13 05:16:14] Action requested: getMenuItems
+[2025-08-13 05:16:14] Menu items fetched: 9
+[2025-08-13 05:16:14] Admin API execution completed
+[2025-08-13 05:16:14] Admin API called
+[2025-08-13 05:16:14] Database connected successfully
+[2025-08-13 05:16:14] Tables created/verified successfully
+[2025-08-13 05:16:14] Action requested: getRecentOrders
+[2025-08-13 05:16:14] Recent orders fetched: 9
+[2025-08-13 05:16:14] Admin API execution completed
+[2025-08-13 05:16:27] Admin API called
+[2025-08-13 05:16:27] Database connected successfully
+[2025-08-13 05:16:27] Tables created/verified successfully
+[2025-08-13 05:16:27] Action requested: getOrdersWithCustomerNames
+[2025-08-13 05:16:27] Invalid action: getOrdersWithCustomerNames
+[2025-08-13 05:16:27] Admin API execution completed
+[2025-08-13 05:16:27] Admin API called
+[2025-08-13 05:16:27] Database connected successfully
+[2025-08-13 05:16:27] Tables created/verified successfully
+[2025-08-13 05:16:27] Action requested: getOrdersManagement
+[2025-08-13 05:16:27] Orders management fetched: 9
+[2025-08-13 05:16:27] Admin API execution completed
+[2025-08-13 05:16:44] Admin API called
+[2025-08-13 05:16:44] Database connected successfully
+[2025-08-13 05:16:44] Tables created/verified successfully
+[2025-08-13 05:16:44] Action requested: getCustomersBasicInfo
+[2025-08-13 05:16:44] Invalid action: getCustomersBasicInfo
+[2025-08-13 05:16:44] Admin API execution completed
+[2025-08-13 05:16:44] Admin API called
+[2025-08-13 05:16:44] Database connected successfully
+[2025-08-13 05:16:44] Tables created/verified successfully
+[2025-08-13 05:16:44] Action requested: getCustomers
+[2025-08-13 05:16:44] Customers fetched: 8
+[2025-08-13 05:16:44] Admin API execution completed
+[2025-08-13 05:17:11] Admin API called
+[2025-08-13 05:17:11] Database connected successfully
+[2025-08-13 05:17:11] Tables created/verified successfully
+[2025-08-13 05:17:11] Action requested: getAnalyticsComplete
+[2025-08-13 05:17:11] Invalid action: getAnalyticsComplete
+[2025-08-13 05:17:11] Admin API execution completed
+[2025-08-13 05:17:11] Admin API called
+[2025-08-13 05:17:11] Database connected successfully
+[2025-08-13 05:17:11] Tables created/verified successfully
+[2025-08-13 05:17:11] Action requested: getAnalytics
+[2025-08-13 05:17:11] Analytics fetched for period: month
+[2025-08-13 05:17:11] Admin API execution completed
+[2025-08-13 05:17:20] Admin API called
+[2025-08-13 05:17:20] Database connected successfully
+[2025-08-13 05:17:20] Tables created/verified successfully
+[2025-08-13 05:17:20] Action requested: getDashboardStats
+[2025-08-13 05:17:20] Dashboard stats calculated successfully
+[2025-08-13 05:17:20] Admin API execution completed
+[2025-08-13 05:17:20] Admin API called
+[2025-08-13 05:17:20] Database connected successfully
+[2025-08-13 05:17:20] Tables created/verified successfully
+[2025-08-13 05:17:20] Action requested: getRecentOrdersWithDetails
+[2025-08-13 05:17:20] Invalid action: getRecentOrdersWithDetails
+[2025-08-13 05:17:20] Admin API execution completed
+[2025-08-13 05:17:20] Admin API called
+[2025-08-13 05:17:20] Database connected successfully
+[2025-08-13 05:17:20] Tables created/verified successfully
+[2025-08-13 05:17:20] Action requested: getPopularItems
+[2025-08-13 05:17:20] Popular items fetched: 10
+[2025-08-13 05:17:20] Admin API execution completed
+[2025-08-13 05:17:20] Admin API called
+[2025-08-13 05:17:20] Database connected successfully
+[2025-08-13 05:17:20] Tables created/verified successfully
+[2025-08-13 05:17:20] Action requested: getRecentOrders
+[2025-08-13 05:17:20] Recent orders fetched: 9
+[2025-08-13 05:17:20] Admin API execution completed
+[2025-08-13 05:17:22] Admin API called
+[2025-08-13 05:17:22] Database connected successfully
+[2025-08-13 05:17:22] Tables created/verified successfully
+[2025-08-13 05:17:22] Action requested: getAnalyticsComplete
+[2025-08-13 05:17:22] Invalid action: getAnalyticsComplete
+[2025-08-13 05:17:22] Admin API execution completed
+[2025-08-13 05:17:22] Admin API called
+[2025-08-13 05:17:22] Database connected successfully
+[2025-08-13 05:17:22] Tables created/verified successfully
+[2025-08-13 05:17:22] Action requested: getAnalytics
+[2025-08-13 05:17:22] Analytics fetched for period: month
+[2025-08-13 05:17:22] Admin API execution completed
+[2025-08-13 05:17:24] Admin API called
+[2025-08-13 05:17:24] Database connected successfully
+[2025-08-13 05:17:24] Tables created/verified successfully
+[2025-08-13 05:17:24] Action requested: getDashboardStats
+[2025-08-13 05:17:24] Dashboard stats calculated successfully
+[2025-08-13 05:17:24] Admin API execution completed
+[2025-08-13 05:17:24] Admin API called
+[2025-08-13 05:17:24] Database connected successfully
+[2025-08-13 05:17:24] Tables created/verified successfully
+[2025-08-13 05:17:24] Action requested: getRecentOrdersWithDetails
+[2025-08-13 05:17:24] Invalid action: getRecentOrdersWithDetails
+[2025-08-13 05:17:24] Admin API execution completed
+[2025-08-13 05:17:24] Admin API called
+[2025-08-13 05:17:24] Database connected successfully
+[2025-08-13 05:17:24] Tables created/verified successfully
+[2025-08-13 05:17:24] Action requested: getPopularItems
+[2025-08-13 05:17:24] Popular items fetched: 10
+[2025-08-13 05:17:24] Admin API execution completed
+[2025-08-13 05:17:24] Admin API called
+[2025-08-13 05:17:24] Database connected successfully
+[2025-08-13 05:17:24] Tables created/verified successfully
+[2025-08-13 05:17:24] Action requested: getRecentOrders
+[2025-08-13 05:17:24] Recent orders fetched: 9
+[2025-08-13 05:17:24] Admin API execution completed
+[2025-08-13 05:17:35] Admin API called
+[2025-08-13 05:17:35] Database connected successfully
+[2025-08-13 05:17:35] Tables created/verified successfully
+[2025-08-13 05:17:35] Action requested: getRecentOrders
+[2025-08-13 05:17:35] Recent orders fetched: 9
+[2025-08-13 05:17:35] Admin API execution completed
+[2025-08-13 05:41:44] Admin API called
+[2025-08-13 05:41:44] Database connected successfully
+[2025-08-13 05:41:44] Tables created/verified successfully
+[2025-08-13 05:41:44] Action requested: getDashboardStatsFromAllOrders
+[2025-08-13 05:41:44] Invalid action: getDashboardStatsFromAllOrders
+[2025-08-13 05:41:44] Admin API execution completed
+[2025-08-13 05:41:44] Admin API called
+[2025-08-13 05:41:44] Database connected successfully
+[2025-08-13 05:41:44] Tables created/verified successfully
+[2025-08-13 05:41:44] Action requested: getRecentOrdersFromAllOrders
+[2025-08-13 05:41:44] Invalid action: getRecentOrdersFromAllOrders
+[2025-08-13 05:41:44] Admin API execution completed
+[2025-08-13 05:41:44] Admin API called
+[2025-08-13 05:41:44] Database connected successfully
+[2025-08-13 05:41:44] Tables created/verified successfully
+[2025-08-13 05:41:44] Action requested: getPopularItems
+[2025-08-13 05:41:44] Popular items fetched: 10
+[2025-08-13 05:41:44] Admin API execution completed
+[2025-08-13 05:41:44] Admin API called
+[2025-08-13 05:41:44] Database connected successfully
+[2025-08-13 05:41:44] Tables created/verified successfully
+[2025-08-13 05:41:44] Action requested: getMenuItems
+[2025-08-13 05:41:44] Menu items fetched: 9
+[2025-08-13 05:41:44] Admin API execution completed
+[2025-08-13 05:41:51] Admin API called
+[2025-08-13 05:41:51] Database connected successfully
+[2025-08-13 05:41:51] Tables created/verified successfully
+[2025-08-13 05:41:51] Action requested: getOrdersManagementFromAllOrders
+[2025-08-13 05:41:51] Invalid action: getOrdersManagementFromAllOrders
+[2025-08-13 05:41:51] Admin API execution completed
+[2025-08-13 05:41:51] Admin API called
+[2025-08-13 05:41:51] Database connected successfully
+[2025-08-13 05:41:51] Tables created/verified successfully
+[2025-08-13 05:41:51] Action requested: getMenuItems
+[2025-08-13 05:41:51] Menu items fetched: 9
+[2025-08-13 05:41:51] Admin API execution completed
+[2025-08-13 05:41:54] Admin API called
+[2025-08-13 05:41:54] Database connected successfully
+[2025-08-13 05:41:54] Tables created/verified successfully
+[2025-08-13 05:41:54] Action requested: getCustomersFromAllOrders
+[2025-08-13 05:41:54] Invalid action: getCustomersFromAllOrders
+[2025-08-13 05:41:54] Admin API execution completed
+[2025-08-13 05:41:55] Admin API called
+[2025-08-13 05:41:55] Database connected successfully
+[2025-08-13 05:41:55] Tables created/verified successfully
+[2025-08-13 05:41:55] Action requested: getDashboardStatsFromAllOrders
+[2025-08-13 05:41:55] Invalid action: getDashboardStatsFromAllOrders
+[2025-08-13 05:41:55] Admin API execution completed
+[2025-08-13 05:41:55] Admin API called
+[2025-08-13 05:41:55] Database connected successfully
+[2025-08-13 05:41:55] Tables created/verified successfully
+[2025-08-13 05:41:55] Action requested: getRecentOrdersFromAllOrders
+[2025-08-13 05:41:55] Invalid action: getRecentOrdersFromAllOrders
+[2025-08-13 05:41:55] Admin API execution completed
+[2025-08-13 05:41:55] Admin API called
+[2025-08-13 05:41:55] Database connected successfully
+[2025-08-13 05:41:55] Tables created/verified successfully
+[2025-08-13 05:41:55] Action requested: getPopularItems
+[2025-08-13 05:41:55] Popular items fetched: 10
+[2025-08-13 05:41:55] Admin API execution completed
+[2025-08-13 05:42:03] Admin API called
+[2025-08-13 05:42:03] Database connected successfully
+[2025-08-13 05:42:03] Tables created/verified successfully
+[2025-08-13 05:42:03] Action requested: getOrdersManagementFromAllOrders
+[2025-08-13 05:42:03] Invalid action: getOrdersManagementFromAllOrders
+[2025-08-13 05:42:03] Admin API execution completed
+[2025-08-13 05:42:11] Admin API called
+[2025-08-13 05:42:11] Database connected successfully
+[2025-08-13 05:42:11] Tables created/verified successfully
+[2025-08-13 05:42:11] Action requested: getMenuItems
+[2025-08-13 05:42:11] Menu items fetched: 9
+[2025-08-13 05:42:11] Admin API execution completed
+[2025-08-13 05:42:12] Admin API called
+[2025-08-13 05:42:12] Database connected successfully
+[2025-08-13 05:42:12] Tables created/verified successfully
+[2025-08-13 05:42:12] Action requested: getCustomersFromAllOrders
+[2025-08-13 05:42:12] Invalid action: getCustomersFromAllOrders
+[2025-08-13 05:42:12] Admin API execution completed
+[2025-08-13 05:42:14] Admin API called
+[2025-08-13 05:42:14] Database connected successfully
+[2025-08-13 05:42:14] Tables created/verified successfully
+[2025-08-13 05:42:14] Action requested: getDashboardStatsFromAllOrders
+[2025-08-13 05:42:14] Invalid action: getDashboardStatsFromAllOrders
+[2025-08-13 05:42:14] Admin API execution completed
+[2025-08-13 05:42:14] Admin API called
+[2025-08-13 05:42:14] Database connected successfully
+[2025-08-13 05:42:14] Tables created/verified successfully
+[2025-08-13 05:42:14] Action requested: getRecentOrdersFromAllOrders
+[2025-08-13 05:42:14] Invalid action: getRecentOrdersFromAllOrders
+[2025-08-13 05:42:14] Admin API execution completed
+[2025-08-13 05:42:14] Admin API called
+[2025-08-13 05:42:14] Database connected successfully
+[2025-08-13 05:42:14] Tables created/verified successfully
+[2025-08-13 05:42:14] Action requested: getPopularItems
+[2025-08-13 05:42:14] Popular items fetched: 10
+[2025-08-13 05:42:14] Admin API execution completed

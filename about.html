@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - FoodMood</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        .header {
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .nav-logo h2 {
+            color: #ff6b35;
+            font-size: 1.8rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: #ff6b35;
+        }
+
+        .cart-icon {
+            position: relative;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #ff6b35;
+            color: white;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .bar {
+            width: 25px;
+            height: 3px;
+            background: #333;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* Page Hero */
+        .page-hero {
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: white;
+            text-align: center;
+            padding: 120px 0 80px;
+            margin-top: 70px;
+        }
+
+        .page-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .page-hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Our Story Section */
+        .our-story {
+            padding: 4rem 0;
+            background: white;
+        }
+
+        .story-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .story-text h2 {
+            color: #ff6b35;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .story-text p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #666;
+        }
+
+        .story-image img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        /* Our Values */
+        .our-values {
+            padding: 4rem 0;
+            background: #f8f9fa;
+        }
+
+        .our-values h2 {
+            text-align: center;
+            color: #ff6b35;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .value-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .value-icon {
+            font-size: 3rem;
+            color: #ff6b35;
+            margin-bottom: 1rem;
+        }
+
+        .value-card h3 {
+            color: #333;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .value-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Our Team */
+        .our-team {
+            padding: 4rem 0;
+            background: white;
+        }
+
+        .our-team h2 {
+            text-align: center;
+            color: #ff6b35;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .team-member {
+            text-align: center;
+            padding: 2rem;
+            background: #f8f9fa;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+        }
+
+        .team-member img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 4px solid #ff6b35;
+        }
+
+        .team-member h4 {
+            color: #333;
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .team-member p:first-of-type {
+            color: #ff6b35;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .team-member p:last-of-type {
+            color: #666;
+            font-style: italic;
+            line-height: 1.5;
+        }
+
+        /* Our Journey */
+        .our-journey {
+            padding: 4rem 0;
+            background: #f8f9fa;
+        }
+
+        .our-journey h2 {
+            text-align: center;
+            color: #ff6b35;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 100%;
+            background: #ff6b35;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .timeline-item:nth-child(odd) {
+            flex-direction: row;
+        }
+
+        .timeline-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .timeline-year {
+            background: #ff6b35;
+            color: white;
+            padding: 1rem 1.5rem;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            min-width: 100px;
+            text-align: center;
+            z-index: 2;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin: 0 2rem;
+            flex: 1;
+        }
+
+        .timeline-content h4 {
+            color: #ff6b35;
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .timeline-content p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Statistics */
+        .statistics {
+            padding: 4rem 0;
+            background: #ff6b35;
+            color: white;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .loading {
+            opacity: 0.7;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 0.7; }
+            50% { opacity: 1; }
+            100% { opacity: 0.7; }
+        }
+
+        .error-msg {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+        /* Footer */
+        .footer {
+            background: #2c3e50;
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3,
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: #ff6b35;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: #bdc3c7;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: #ff6b35;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: #34495e;
+            border-radius: 50%;
+            transition: background 0.3s;
+        }
+
+        .social-links a:hover {
+            background: #ff6b35;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #34495e;
+            color: #bdc3c7;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background-color: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0,0,0,0.05);
+                padding: 2rem 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .hamburger.active .bar:nth-child(2) {
+                opacity: 0;
+            }
+
+            .hamburger.active .bar:nth-child(1) {
+                transform: translateY(8px) rotate(45deg);
+            }
+
+            .hamburger.active .bar:nth-child(3) {
+                transform: translateY(-8px) rotate(-45deg);
+            }
+
+            .page-hero h1 {
+                font-size: 2rem;
+            }
+
+            .story-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .story-text h2, 
+            .our-values h2, 
+            .our-team h2, 
+            .our-journey h2 {
+                font-size: 2rem;
+            }
+
+            .timeline::before {
+                left: 30px;
+            }
+
+            .timeline-item {
+                flex-direction: row !important;
+                padding-left: 70px;
+            }
+
+            .timeline-item:nth-child(even) {
+                flex-direction: row !important;
+            }
+
+            .timeline-year {
+                position: absolute;
+                left: 0;
+                min-width: 60px;
+                padding: 0.5rem;
+                font-size: 0.9rem;
+            }
+
+            .timeline-content {
+                margin: 0;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container container">
+                <div class="nav-logo">
+                    <h2>🍴 FoodMood</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="menu.html" class="nav-link">Menu</a></li>
+                    <li><a href="about.html" class="nav-link active">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="track-order.html" class="nav-link">Track-order</a></li>
+                    <li><a href="cart.html" class="nav-link cart-icon">
+                        🛒
+                        <span class="cart-count">0</span>
+                    </a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- About Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>About FoodMood</h1>
+            <p>Bringing Bangladesh's finest flavors to your doorstep since 2020</p>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="our-story">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text">
+                    <h2>Our Story</h2>
+                    <p>Founded in the heart of Dhaka in 2020, FoodMood began as a small dream to connect food lovers across Bangladesh with authentic, delicious meals. What started as a local initiative in Dhanmondi has now grown to serve customers in Dhaka, Chittagong, Sylhet, and Rajshahi.</p>
+                    
+                    <p>We understand the rich culinary heritage of Bangladesh - from the aromatic biryanis of Old Dhaka to the fresh seafood of Chittagong, from the sweet delights of Cumilla to the spicy flavors of Sylhet. Our mission is to bring these authentic tastes to your home, prepared by skilled chefs who respect our culinary traditions.</p>
+                    
+                    <p>During the challenging times of 2020-2021, we stood by our community, ensuring safe food delivery when people needed it most. Today, we continue to serve with the same dedication and love for food that brought us together.</p>
+                </div>
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=500&h=400&fit=crop" alt="Our Kitchen">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="our-values">
+        <div class="container">
+            <h2>Our Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">❤️</div>
+                    <h3>দেশি স্বাদ (Authentic Taste)</h3>
+                    <p>We preserve the authentic flavors of Bangladesh using traditional recipes passed down through generations. Every dish tells a story of our rich culinary heritage.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🍃</div>
+                    <h3>Fresh & Halal</h3>
+                    <p>All our ingredients are sourced fresh from local markets in Dhaka and other cities. We maintain strict halal standards as per Islamic guidelines.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">👥</div>
+                    <h3>Community First</h3>
+                    <p>We support local farmers and suppliers across Bangladesh, contributing to our economy while ensuring the freshest ingredients for our customers.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🏍️</div>
+                    <h3>Fast Delivery</h3>
+                    <p>Whether you're in Gulshan, Banani, Uttara, or any corner of our serving cities, we ensure your food reaches you hot and fresh within 30 minutes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="our-team">
+        <div class="container">
+            <h2>Meet Our Team</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="image/abid.jpg" alt="Team Member">
+                    <h4>Md.Abid Shahoriar Esti</h4>
+                    <p>Operations Manager</p>
+                    <p>"From a small restaurant in Puran Dhaka to serving thousands daily - this journey has been incredible."</p>
+                </div>
+                <div class="team-member">
+                    <img src="image/kuasha.jpg" alt="Team Member">
+                    <h4>Mst.Kamily Zaman</h4>
+                    <p>Founder & CEO</p>
+                    <p>"Managing deliveries across Dhaka's busy streets is challenging, but seeing happy customers makes it worthwhile."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Journey -->
+    <section class="our-journey">
+        <div class="container">
+            <h2>Our Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2020</div>
+                    <div class="timeline-content">
+                        <h4>The Beginning</h4>
+                        <p>Started with a small kitchen in Dhanmondi, serving homemade Bengali meals to local communities during lockdown.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2021</div>
+                    <div class="timeline-content">
+                        <h4>Expansion</h4>
+                        <p>Extended services to Gulshan, Banani, and Uttara. Introduced our signature Kacchi Biryani that became an instant hit.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2022</div>
+                    <div class="timeline-content">
+                        <h4>Going Digital</h4>
+                        <p>Launched our mobile app and website. Started accepting bKash, Nagad, and other local payment methods.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2023</div>
+                    <div class="timeline-content">
+                        <h4>Multi-City</h4>
+                        <p>Expanded to Chittagong and Sylhet. Partnered with local restaurants to bring regional specialties to our menu.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-content">
+                        <h4>Recognition</h4>
+                        <p>Won "Best Food Delivery Service in Bangladesh" award. Now serving customers across multiple cities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number loading" id="customers-count">0</div>
+                    <div class="stat-label">Total Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number loading" id="total-orders-count">0</div>
+                    <div class="stat-label">Total Orders</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number loading" id="menu-items-count">0</div>
+                    <div class="stat-label">Items Ordered</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number loading" id="delivered-orders-count">0</div>
+                    <div class="stat-label">Orders Delivered</div>
+                </div>
+            </div>
+            <div class="error-msg" id="error-msg" style="display: none;"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🍴 FoodMood</h3>
+                    <p>Bringing authentic Bangladeshi flavors to your doorstep</p>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">📷</a>
+                        <a href="#">📺</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Service Areas</h4>
+                    <ul>
+                        <li>Dhaka (All Areas)</li>
+                        <li>Chittagong</li>
+                        <li>Sylhet</li>
+                        <li>Rajshahi</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📞 +880-01727590390</p>
+                    <p>✉️ info@foodmood.bd</p>
+                    <p>📍 House 15, Road 27, Mirpur, Dhaka</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FoodMood Bangladesh. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+
+        // Cart functionality
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        const cartCountElement = document.querySelector('.cart-count');
+
+        function updateCartCount() {
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartCountElement.textContent = totalItems;
+        }
+
+        updateCartCount();
+
+        // Enhanced Statistics with Better Error Handling
+        function animateStats() {
+            const statsSection = document.querySelector('.statistics');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        console.log('Loading statistics...');
+                        
+                        // Show loading state
+                        const statNumbers = document.querySelectorAll('.stat-number');
+                        statNumbers.forEach(num => num.classList.add('loading'));
+                        
+                        fetch('get_stats.php')
+                            .then(response => {
+                                console.log('Response status:', response.status);
+                                console.log('Response headers:', response.headers);
+                                
+                                if (!response.ok) {
+                                    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                                }
+                                
+                                return response.text(); // Get text first to debug
+                            })
+                            .then(text => {
+                                console.log('Raw response:', text);
+                                
+                                try {
+                                    const data = JSON.parse(text);
+                                    console.log('Parsed data:', data);
+                                    
+                                    if (data.error) {
+                                        throw new Error(data.error);
+                                    }
+                                    
+                                    // Update statistics
+                                    const statElements = [
+                                        { element: document.getElementById('customers-count'), value: data.customers || 0 },
+                                        { element: document.getElementById('total-orders-count'), value: data.total_orders || 0 },
+                                        { element: document.getElementById('menu-items-count'), value: data.menu_items || 0 },
+                                        { element: document.getElementById('delivered-orders-count'), value: data.delivered_orders || 0 }
+                                    ];
+
+                                    statElements.forEach(stat => {
+                                        stat.element.classList.remove('loading');
+                                        const finalValue = stat.value;
+                                        
+                                        if (finalValue === 0) {
+                                            stat.element.textContent = "0";
+                                        } else {
+                                            let currentValue = 0;
+                                            const increment = Math.max(1, finalValue / 30);
+                                            
+                                            const updateCounter = () => {
+                                                if (currentValue < finalValue) {
+                                                    currentValue += increment;
+                                                    stat.element.textContent = Math.floor(currentValue);
+                                                    requestAnimationFrame(updateCounter);
+                                                } else {
+                                                    stat.element.textContent = finalValue;
+                                                }
+                                            };
+                                            
+                                            updateCounter();
+                                        }
+                                    });
+                                    
+                                } catch (parseError) {
+                                    console.error('JSON parse error:', parseError);
+                                    console.error('Response text:', text);
+                                    throw new Error('Invalid JSON response from server');
+                                }
+                            })
+                            .catch(error => {
+                                console.error('Fetch error:', error);
+                                
+                                // Remove loading and show error
+                                const statNumbers = document.querySelectorAll('.stat-number');
+                                statNumbers.forEach(num => {
+                                    num.classList.remove('loading');
+                                    num.textContent = '0';
+                                });
+                                
+                                // Show error message
+                                const errorMsg = document.getElementById('error-msg');
+                                errorMsg.textContent = `Error loading statistics: ${error.message}`;
+                                errorMsg.style.display = 'block';
+                            });
+                            
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            observer.observe(statsSection);
+        }
+
+        // Initialize
+        animateStats();
+
+        // Rest of your existing JavaScript...
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+                header.style.backdropFilter = 'blur(10px)';
+            } else {
+                header.style.background = '#fff';
+                header.style.backdropFilter = 'none';
+            }
+        });
+
+        const timelineItems = document.querySelectorAll('.timeline-item');
+        const timelineObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.3 });
+
+        timelineItems.forEach(item => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateY(20px)';
+            item.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            timelineObserver.observe(item);
+        });
+
+        const valueCards = document.querySelectorAll('.value-card');
+        valueCards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.boxShadow = '0 15px 30px rgba(255, 107, 53, 0.3)';
+                card.style.borderColor = '#ff6b35';
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';
+                card.style.borderColor = 'transparent';
+            });
+        });
+    </script>
+</body>
+</html>

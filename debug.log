@@ -1,0 +1,331 @@
+2025-08-04 18:12:26 - Script started
+2025-08-04 18:12:26 - Database connected successfully
+2025-08-04 18:12:26 - Invalid request method: GET
+2025-08-04 18:12:26 - Database connection closed
+2025-08-04 18:12:26 - Script ended
+2025-08-04 19:06:27 - Script started
+2025-08-04 19:06:27 - Database connected successfully
+2025-08-04 19:06:27 - POST request received
+2025-08-04 19:06:27 - Raw input: {"cart":[{"id":"10","name":"Margherita Pizza","price":650,"quantity":1},{"id":"18","name":"Chocolate Cake","price":180,"quantity":1}],"totals":{"subtotal":830,"delivery_fee":60,"tax":42,"discount":0,"total":932}}
+2025-08-04 19:06:27 - JSON decoded successfully
+2025-08-04 19:06:27 - Cart items count: 2
+2025-08-04 19:06:27 - Generated order ID: ORD-20250804-3F0F5E
+2025-08-04 19:06:27 - Transaction started
+2025-08-04 19:06:27 - Order values - Subtotal: 830, Delivery: 60, Tax: 42, Discount: 0, Total: 932
+2025-08-04 19:06:27 - Order inserted successfully
+2025-08-04 19:06:27 - Processing item 0: Margherita Pizza, Price: 650, Qty: 1
+2025-08-04 19:06:27 - Processing item 1: Chocolate Cake, Price: 180, Qty: 1
+2025-08-04 19:06:28 - All items inserted successfully
+2025-08-04 19:06:28 - Transaction committed
+2025-08-04 19:06:28 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250804-3F0F5E","total_amount":932}
+2025-08-04 19:06:28 - Database connection closed
+2025-08-04 19:06:28 - Script ended
+2025-08-04 19:08:14 - Script started
+2025-08-04 19:08:14 - Database connected successfully
+2025-08-04 19:08:14 - POST request received
+2025-08-04 19:08:14 - Raw input: {"cart":[{"id":"16","name":"Alfredo Pasta","price":420,"quantity":3},{"id":"17","name":"Spaghetti Bolognese","price":380,"quantity":1},{"id":"18","name":"Chocolate Cake","price":180,"quantity":2}],"totals":{"subtotal":2000,"delivery_fee":60,"tax":100,"discount":200,"total":1960}}
+2025-08-04 19:08:14 - JSON decoded successfully
+2025-08-04 19:08:14 - Cart items count: 3
+2025-08-04 19:08:14 - Generated order ID: ORD-20250804-EB2F9A
+2025-08-04 19:08:14 - Transaction started
+2025-08-04 19:08:14 - Order values - Subtotal: 2000, Delivery: 60, Tax: 100, Discount: 200, Total: 1960
+2025-08-04 19:08:14 - Order inserted successfully
+2025-08-04 19:08:14 - Processing item 0: Alfredo Pasta, Price: 420, Qty: 3
+2025-08-04 19:08:14 - Processing item 1: Spaghetti Bolognese, Price: 380, Qty: 1
+2025-08-04 19:08:14 - Processing item 2: Chocolate Cake, Price: 180, Qty: 2
+2025-08-04 19:08:14 - All items inserted successfully
+2025-08-04 19:08:14 - Transaction committed
+2025-08-04 19:08:14 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250804-EB2F9A","total_amount":1960}
+2025-08-04 19:08:14 - Database connection closed
+2025-08-04 19:08:14 - Script ended
+2025-08-04 19:47:45 - Script started
+2025-08-04 19:47:45 - Database connected successfully
+2025-08-04 19:47:45 - POST request received
+2025-08-04 19:47:45 - Raw input: {"cart":[{"id":"10","name":"Margherita Pizza","price":650,"quantity":1},{"id":"11","name":"Pepperoni Pizza","price":750,"quantity":5},{"id":"12","name":"BBQ Chicken Pizza","price":850,"quantity":1}],"totals":{"subtotal":5250,"delivery_fee":60,"tax":263,"discount":0,"total":5573}}
+2025-08-04 19:47:45 - JSON decoded successfully
+2025-08-04 19:47:45 - Cart items count: 3
+2025-08-04 19:47:45 - Generated order ID: ORD-20250804-163340
+2025-08-04 19:47:45 - Transaction started
+2025-08-04 19:47:45 - Order values - Subtotal: 5250, Delivery: 60, Tax: 263, Discount: 0, Total: 5573
+2025-08-04 19:47:45 - Order inserted successfully
+2025-08-04 19:47:45 - Processing item 0: Margherita Pizza, Price: 650, Qty: 1
+2025-08-04 19:47:45 - Processing item 1: Pepperoni Pizza, Price: 750, Qty: 5
+2025-08-04 19:47:45 - Processing item 2: BBQ Chicken Pizza, Price: 850, Qty: 1
+2025-08-04 19:47:45 - All items inserted successfully
+2025-08-04 19:47:45 - Transaction committed
+2025-08-04 19:47:45 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250804-163340","total_amount":5573}
+2025-08-04 19:47:45 - Database connection closed
+2025-08-04 19:47:45 - Script ended
+2025-08-04 20:19:57 - Script started
+2025-08-04 20:19:57 - Database connected successfully
+2025-08-04 20:19:57 - POST request received
+2025-08-04 20:19:57 - Raw input: {"cart":[{"id":"1","name":"Chicken Biryani","price":350,"quantity":1},{"id":"2","name":"Beef Bhuna","price":450,"quantity":5}],"totals":{"subtotal":2600,"delivery_fee":60,"tax":130,"discount":0,"total":2790}}
+2025-08-04 20:19:57 - JSON decoded successfully
+2025-08-04 20:19:57 - Cart items count: 2
+2025-08-04 20:19:57 - Generated order ID: ORD-20250804-D92C22
+2025-08-04 20:19:57 - Transaction started
+2025-08-04 20:19:57 - Order values - Subtotal: 2600, Delivery: 60, Tax: 130, Discount: 0, Total: 2790
+2025-08-04 20:19:57 - Order inserted successfully
+2025-08-04 20:19:57 - Processing item 0: Chicken Biryani, Price: 350, Qty: 1
+2025-08-04 20:19:57 - Processing item 1: Beef Bhuna, Price: 450, Qty: 5
+2025-08-04 20:19:57 - All items inserted successfully
+2025-08-04 20:19:57 - Transaction committed
+2025-08-04 20:19:57 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250804-D92C22","total_amount":2790}
+2025-08-04 20:19:57 - Database connection closed
+2025-08-04 20:19:57 - Script ended
+2025-08-05 04:56:33 - Script started
+2025-08-05 04:56:33 - Database connected successfully
+2025-08-05 04:56:33 - POST request received
+2025-08-05 04:56:33 - Raw input: {"cart":[{"id":"4","name":"Classic Cheese Pizza","price":299,"quantity":1},{"id":"1","name":"Spicy Penne Pasta","price":499,"quantity":1},{"id":"2","name":"Spicy Chicken Biryani","price":350,"quantity":1},{"id":"3","name":"Mutton Biryani","price":450,"quantity":3}],"totals":{"subtotal":2498,"delivery_fee":60,"tax":125,"discount":0,"total":2683}}
+2025-08-05 04:56:33 - JSON decoded successfully
+2025-08-05 04:56:33 - Cart items count: 4
+2025-08-05 04:56:33 - Generated order ID: ORD-20250805-1EFBCA
+2025-08-05 04:56:33 - Transaction started
+2025-08-05 04:56:33 - Order values - Subtotal: 2498, Delivery: 60, Tax: 125, Discount: 0, Total: 2683
+2025-08-05 04:56:33 - Order inserted successfully
+2025-08-05 04:56:33 - Processing item 0: Classic Cheese Pizza, Price: 299, Qty: 1
+2025-08-05 04:56:33 - Processing item 1: Spicy Penne Pasta, Price: 499, Qty: 1
+2025-08-05 04:56:33 - Processing item 2: Spicy Chicken Biryani, Price: 350, Qty: 1
+2025-08-05 04:56:33 - Processing item 3: Mutton Biryani, Price: 450, Qty: 3
+2025-08-05 04:56:34 - All items inserted successfully
+2025-08-05 04:56:34 - Transaction committed
+2025-08-05 04:56:34 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250805-1EFBCA","total_amount":2683}
+2025-08-05 04:56:34 - Database connection closed
+2025-08-05 04:56:34 - Script ended
+2025-08-05 05:01:29 - Script started
+2025-08-05 05:01:29 - Database connected successfully
+2025-08-05 05:01:29 - POST request received
+2025-08-05 05:01:29 - Raw input: {"cart":[{"id":"6","name":"Panta bhat","price":125,"quantity":1}],"totals":{"subtotal":125,"delivery_fee":60,"tax":6,"discount":0,"total":191}}
+2025-08-05 05:01:29 - JSON decoded successfully
+2025-08-05 05:01:29 - Cart items count: 1
+2025-08-05 05:01:29 - Generated order ID: ORD-20250805-937F72
+2025-08-05 05:01:29 - Transaction started
+2025-08-05 05:01:29 - Order values - Subtotal: 125, Delivery: 60, Tax: 6, Discount: 0, Total: 191
+2025-08-05 05:01:29 - Order inserted successfully
+2025-08-05 05:01:29 - Processing item 0: Panta bhat, Price: 125, Qty: 1
+2025-08-05 05:01:29 - All items inserted successfully
+2025-08-05 05:01:29 - Transaction committed
+2025-08-05 05:01:29 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250805-937F72","total_amount":191}
+2025-08-05 05:01:29 - Database connection closed
+2025-08-05 05:01:29 - Script ended
+2025-08-05 05:06:18 - Script started
+2025-08-05 05:06:18 - Database connected successfully
+2025-08-05 05:06:18 - POST request received
+2025-08-05 05:06:18 - Raw input: {"cart":[{"id":"5","name":"Pepperoni Vodka Pizza","price":301,"quantity":1},{"id":"3","name":"Mutton Biryani","price":450,"quantity":2}],"totals":{"subtotal":1201,"delivery_fee":60,"tax":60,"discount":0,"total":1321}}
+2025-08-05 05:06:18 - JSON decoded successfully
+2025-08-05 05:06:18 - Cart items count: 2
+2025-08-05 05:06:18 - Generated order ID: ORD-20250805-A488E2
+2025-08-05 05:06:18 - Transaction started
+2025-08-05 05:06:18 - Order values - Subtotal: 1201, Delivery: 60, Tax: 60, Discount: 0, Total: 1321
+2025-08-05 05:06:18 - Order inserted successfully
+2025-08-05 05:06:18 - Processing item 0: Pepperoni Vodka Pizza, Price: 301, Qty: 1
+2025-08-05 05:06:18 - Processing item 1: Mutton Biryani, Price: 450, Qty: 2
+2025-08-05 05:06:18 - All items inserted successfully
+2025-08-05 05:06:18 - Transaction committed
+2025-08-05 05:06:18 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250805-A488E2","total_amount":1321}
+2025-08-05 05:06:18 - Database connection closed
+2025-08-05 05:06:18 - Script ended
+2025-08-05 08:34:47 - Script started
+2025-08-05 08:34:47 - Database connected successfully
+2025-08-05 08:34:47 - POST request received
+2025-08-05 08:34:47 - Raw input: {"cart":[{"id":"7","name":"Beef Burger","price":125,"quantity":1}],"totals":{"subtotal":125,"delivery_fee":60,"tax":6,"discount":0,"total":191}}
+2025-08-05 08:34:47 - JSON decoded successfully
+2025-08-05 08:34:47 - Cart items count: 1
+2025-08-05 08:34:47 - Generated order ID: ORD-20250805-78FE29
+2025-08-05 08:34:47 - Transaction started
+2025-08-05 08:34:47 - Order values - Subtotal: 125, Delivery: 60, Tax: 6, Discount: 0, Total: 191
+2025-08-05 08:34:47 - Order inserted successfully
+2025-08-05 08:34:47 - Processing item 0: Beef Burger, Price: 125, Qty: 1
+2025-08-05 08:34:47 - All items inserted successfully
+2025-08-05 08:34:47 - Transaction committed
+2025-08-05 08:34:47 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250805-78FE29","total_amount":191}
+2025-08-05 08:34:47 - Database connection closed
+2025-08-05 08:34:47 - Script ended
+2025-08-12 04:39:49 - Script started
+2025-08-12 04:39:49 - Database connected successfully
+2025-08-12 04:39:49 - POST request received
+2025-08-12 04:39:49 - Raw input: {"cart":[{"id":"6","name":"Panta bhat","price":125,"quantity":2},{"id":"1","name":"Spicy Penne Pasta","price":499,"quantity":1},{"id":"3","name":"Mutton Biryani","price":450,"quantity":1}],"totals":{"subtotal":1199,"delivery_fee":60,"tax":60,"discount":0,"total":1319}}
+2025-08-12 04:39:49 - JSON decoded successfully
+2025-08-12 04:39:49 - Cart items count: 3
+2025-08-12 04:39:49 - Generated order ID: ORD-20250812-5D7B88
+2025-08-12 04:39:49 - Transaction started
+2025-08-12 04:39:49 - Order values - Subtotal: 1199, Delivery: 60, Tax: 60, Discount: 0, Total: 1319
+2025-08-12 04:39:49 - Order inserted successfully
+2025-08-12 04:39:49 - Processing item 0: Panta bhat, Price: 125, Qty: 2
+2025-08-12 04:39:49 - Processing item 1: Spicy Penne Pasta, Price: 499, Qty: 1
+2025-08-12 04:39:49 - Processing item 2: Mutton Biryani, Price: 450, Qty: 1
+2025-08-12 04:39:49 - All items inserted successfully
+2025-08-12 04:39:49 - Transaction committed
+2025-08-12 04:39:49 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250812-5D7B88","total_amount":1319}
+2025-08-12 04:39:49 - Database connection closed
+2025-08-12 04:39:49 - Script ended
+2025-08-12 07:25:50 - Script started
+2025-08-12 07:25:50 - Database connected successfully
+2025-08-12 07:25:50 - POST request received
+2025-08-12 07:25:50 - Raw input: {"cart":[{"id":"8","name":"Cold Drinks","price":80,"quantity":1},{"id":"4","name":"Classic Cheese Pizza","price":299,"quantity":1},{"id":"5","name":"Pepperoni Vodka Pizza","price":301,"quantity":3}],"totals":{"subtotal":1282,"delivery_fee":60,"tax":64,"discount":128,"total":1278}}
+2025-08-12 07:25:50 - JSON decoded successfully
+2025-08-12 07:25:50 - Cart items count: 3
+2025-08-12 07:25:50 - Generated order ID: ORD-20250812-EDE431
+2025-08-12 07:25:50 - Transaction started
+2025-08-12 07:25:50 - Order values - Subtotal: 1282, Delivery: 60, Tax: 64, Discount: 128, Total: 1278
+2025-08-12 07:25:50 - Order inserted successfully
+2025-08-12 07:25:50 - Processing item 0: Cold Drinks, Price: 80, Qty: 1
+2025-08-12 07:25:50 - Processing item 1: Classic Cheese Pizza, Price: 299, Qty: 1
+2025-08-12 07:25:50 - Processing item 2: Pepperoni Vodka Pizza, Price: 301, Qty: 3
+2025-08-12 07:25:50 - All items inserted successfully
+2025-08-12 07:25:50 - Transaction committed
+2025-08-12 07:25:50 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250812-EDE431","total_amount":1278}
+2025-08-12 07:25:50 - Database connection closed
+2025-08-12 07:25:50 - Script ended
+2025-08-12 14:07:53 - Script started
+2025-08-12 14:07:53 - Database connected successfully
+2025-08-12 14:07:53 - POST request received
+2025-08-12 14:07:53 - Raw input: {"cart":[{"id":"8","name":"Cold Drinks","price":80,"quantity":1},{"id":"6","name":"Panta bhat","price":125,"quantity":1},{"id":"4","name":"Classic Cheese Pizza","price":299,"quantity":3}],"customer":{"name":"abid","email":"abid@gmail.com","phone":"01727590390","address":"Daffodil International University | DIU","paymentMethod":"Cash on Delivery","specialInstructions":""},"totals":{"subtotal":1102,"delivery_fee":60,"tax":55,"discount":110,"total":1107}}
+2025-08-12 14:07:53 - JSON decoded successfully
+2025-08-12 14:07:53 - Cart items count: 3
+2025-08-12 14:07:53 - Generated order ID: ORD-20250812-94002D
+2025-08-12 14:07:53 - Transaction started
+2025-08-12 14:07:53 - Order values - Subtotal: 1102, Delivery: 60, Tax: 55, Discount: 110, Total: 1107
+2025-08-12 14:07:53 - Order inserted successfully
+2025-08-12 14:07:53 - Processing item 0: Cold Drinks, Price: 80, Qty: 1
+2025-08-12 14:07:53 - Processing item 1: Panta bhat, Price: 125, Qty: 1
+2025-08-12 14:07:53 - Processing item 2: Classic Cheese Pizza, Price: 299, Qty: 3
+2025-08-12 14:07:53 - All items inserted successfully
+2025-08-12 14:07:53 - Transaction committed
+2025-08-12 14:07:53 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250812-94002D","total_amount":1107}
+2025-08-12 14:07:53 - Database connection closed
+2025-08-12 14:07:53 - Script ended
+2025-08-12 14:13:42 - Script started
+2025-08-12 14:13:42 - Database connected successfully
+2025-08-12 14:13:42 - POST request received
+2025-08-12 14:13:42 - Raw input: {"cart":[{"id":"7","name":"Beef Burger","price":125,"quantity":1},{"id":"6","name":"Panta bhat","price":125,"quantity":1},{"id":"8","name":"Cold Drinks","price":80,"quantity":1}],"customer":{"name":"sss","email":"abid@gmail.com","phone":"01727590390","address":"Daffodil International University | DIU","paymentMethod":"bKash","specialInstructions":""},"totals":{"subtotal":330,"delivery_fee":60,"tax":17,"discount":0,"total":407}}
+2025-08-12 14:13:42 - JSON decoded successfully
+2025-08-12 14:13:42 - Cart items count: 3
+2025-08-12 14:13:42 - Generated order ID: ORD-20250812-62FC15
+2025-08-12 14:13:42 - Transaction started
+2025-08-12 14:13:42 - Order values - Subtotal: 330, Delivery: 60, Tax: 17, Discount: 0, Total: 407
+2025-08-12 14:13:42 - Order inserted successfully
+2025-08-12 14:13:42 - Processing item 0: Beef Burger, Price: 125, Qty: 1
+2025-08-12 14:13:42 - Processing item 1: Panta bhat, Price: 125, Qty: 1
+2025-08-12 14:13:42 - Processing item 2: Cold Drinks, Price: 80, Qty: 1
+2025-08-12 14:13:42 - All items inserted successfully
+2025-08-12 14:13:42 - Transaction committed
+2025-08-12 14:13:42 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250812-62FC15","total_amount":407}
+2025-08-12 14:13:42 - Database connection closed
+2025-08-12 14:13:42 - Script ended
+2025-08-12 14:44:50 - Script started
+2025-08-12 14:44:50 - Database connected successfully
+2025-08-12 14:44:50 - POST request received
+2025-08-12 14:44:50 - Raw input: {"order_id":"ORD-1755002689645-TST6EV","customer_id":"CUST-1755002689645-6428","cart":[{"id":"5","name":"Pepperoni Vodka Pizza","price":301,"quantity":2,"unique_item_id":"ITEM-1755002660225-9T0R"},{"id":"3","name":"Mutton Biryani","price":450,"quantity":2,"unique_item_id":"ITEM-1755002660226-RBZX"},{"id":"2","name":"Spicy Chicken Biryani","price":350,"quantity":1,"unique_item_id":"ITEM-1755002660226-C4GW"}],"customer":{"customer_id":"CUST-1755002689645-6428","name":"unexpected","email":"un@gmail.com","phone":"01727590390","address":"Daffodil International University | DIU","paymentMethod":"Cash on Delivery","specialInstructions":""},"totals":{"subtotal":1852,"delivery_fee":60,"tax":93,"discount":370,"total":1635}}
+2025-08-12 14:44:50 - JSON decoded successfully
+2025-08-12 14:44:50 - Cart items count: 3
+2025-08-12 14:44:50 - Generated order ID: ORD-20250812-20912E
+2025-08-12 14:44:50 - Transaction started
+2025-08-12 14:44:50 - Order values - Subtotal: 1852, Delivery: 60, Tax: 93, Discount: 370, Total: 1635
+2025-08-12 14:44:50 - Order inserted successfully
+2025-08-12 14:44:50 - Processing item 0: Pepperoni Vodka Pizza, Price: 301, Qty: 2
+2025-08-12 14:44:50 - Processing item 1: Mutton Biryani, Price: 450, Qty: 2
+2025-08-12 14:44:50 - Processing item 2: Spicy Chicken Biryani, Price: 350, Qty: 1
+2025-08-12 14:44:50 - All items inserted successfully
+2025-08-12 14:44:50 - Transaction committed
+2025-08-12 14:44:50 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250812-20912E","total_amount":1635}
+2025-08-12 14:44:50 - Database connection closed
+2025-08-12 14:44:50 - Script ended
+2025-08-12 14:47:10 - Script started
+2025-08-12 14:47:10 - Database connected successfully
+2025-08-12 14:47:10 - POST request received
+2025-08-12 14:47:10 - Raw input: {"order_id":"ORD-1755002830659-I3OA9J","customer_id":"CUST-1755002830659-DJ83","cart":[{"id":"6","name":"Panta bhat","price":125,"quantity":1,"unique_item_id":"ITEM-1755002801418-JUIY"},{"id":"5","name":"Pepperoni Vodka Pizza","price":301,"quantity":1,"unique_item_id":"ITEM-1755002801420-DKZV"},{"id":"3","name":"Mutton Biryani","price":450,"quantity":1,"unique_item_id":"ITEM-1755002801420-LB0D"}],"customer":{"customer_id":"CUST-1755002830659-DJ83","name":"luck","email":"luck@gmail.com","phone":"0139336701","address":"mirpur","paymentMethod":"Rocket","specialInstructions":""},"totals":{"subtotal":876,"delivery_fee":60,"tax":44,"discount":0,"total":980}}
+2025-08-12 14:47:10 - JSON decoded successfully
+2025-08-12 14:47:10 - Cart items count: 3
+2025-08-12 14:47:10 - Generated order ID: ORD-20250812-EBB5A0
+2025-08-12 14:47:10 - Transaction started
+2025-08-12 14:47:10 - Order values - Subtotal: 876, Delivery: 60, Tax: 44, Discount: 0, Total: 980
+2025-08-12 14:47:10 - Order inserted successfully
+2025-08-12 14:47:10 - Processing item 0: Panta bhat, Price: 125, Qty: 1
+2025-08-12 14:47:10 - Processing item 1: Pepperoni Vodka Pizza, Price: 301, Qty: 1
+2025-08-12 14:47:10 - Processing item 2: Mutton Biryani, Price: 450, Qty: 1
+2025-08-12 14:47:10 - All items inserted successfully
+2025-08-12 14:47:10 - Transaction committed
+2025-08-12 14:47:10 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250812-EBB5A0","total_amount":980}
+2025-08-12 14:47:10 - Database connection closed
+2025-08-12 14:47:10 - Script ended
+2025-08-12 14:51:32 - Script started
+2025-08-12 14:51:32 - Database connected successfully
+2025-08-12 14:51:32 - POST request received
+2025-08-12 14:51:32 - Raw input: {"order_id":"ORD-1755003092505-KL12DF","customer_id":"CUST-1755003092505-IT1N","cart":[{"id":"9","name":"The Easiest Pizza","price":349,"quantity":1,"unique_item_id":"ITEM-1755003036224-GF8D"}],"customer":{"customer_id":"CUST-1755003092505-IT1N","name":"done","email":"done@gmail.com","phone":"01721002976","address":"dhanmondi","paymentMethod":"Cash on Delivery","specialInstructions":""},"totals":{"subtotal":349,"delivery_fee":60,"tax":17,"discount":70,"total":356}}
+2025-08-12 14:51:32 - JSON decoded successfully
+2025-08-12 14:51:32 - Cart items count: 1
+2025-08-12 14:51:32 - Generated order ID: ORD-20250812-48BA11
+2025-08-12 14:51:32 - Transaction started
+2025-08-12 14:51:32 - Order values - Subtotal: 349, Delivery: 60, Tax: 17, Discount: 70, Total: 356
+2025-08-12 14:51:32 - Order inserted successfully
+2025-08-12 14:51:32 - Processing item 0: The Easiest Pizza, Price: 349, Qty: 1
+2025-08-12 14:51:32 - All items inserted successfully
+2025-08-12 14:51:32 - Transaction committed
+2025-08-12 14:51:32 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250812-48BA11","total_amount":356}
+2025-08-12 14:51:32 - Database connection closed
+2025-08-12 14:51:32 - Script ended
+2025-08-12 17:23:56 - Script started
+2025-08-12 17:23:56 - Database connected successfully
+2025-08-12 17:23:56 - POST request received
+2025-08-12 17:23:56 - Raw input: {"order_id":"ORD-1755012236603-L0DTC6","customer_id":"CUST-1755012236603-H13P","cart":[{"id":"1","name":"Spicy Penne Pasta","price":499,"quantity":1,"unique_item_id":"ITEM-1755012189770-BKI4"},{"id":"8","name":"Cold Drinks","price":80,"quantity":2,"unique_item_id":"ITEM-1755012189772-AHB4"}],"customer":{"customer_id":"CUST-1755012236603-H13P","name":"shahoriar","email":"shahoriar@gmail.com","phone":"01721654902","address":"gulshan","paymentMethod":"Rocket","specialInstructions":"nothing"},"totals":{"subtotal":659,"delivery_fee":60,"tax":33,"discount":66,"total":686}}
+2025-08-12 17:23:56 - JSON decoded successfully
+2025-08-12 17:23:56 - Cart items count: 2
+2025-08-12 17:23:56 - Generated order ID: ORD-20250812-CAE1A1
+2025-08-12 17:23:56 - Transaction started
+2025-08-12 17:23:56 - Order values - Subtotal: 659, Delivery: 60, Tax: 33, Discount: 66, Total: 686
+2025-08-12 17:23:56 - Order inserted successfully
+2025-08-12 17:23:56 - Processing item 0: Spicy Penne Pasta, Price: 499, Qty: 1
+2025-08-12 17:23:56 - Processing item 1: Cold Drinks, Price: 80, Qty: 2
+2025-08-12 17:23:56 - All items inserted successfully
+2025-08-12 17:23:56 - Transaction committed
+2025-08-12 17:23:56 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250812-CAE1A1","total_amount":686}
+2025-08-12 17:23:56 - Database connection closed
+2025-08-12 17:23:56 - Script ended
+2025-08-12 18:40:03 - Script started
+2025-08-12 18:40:03 - Database connected successfully
+2025-08-12 18:40:03 - POST request received
+2025-08-12 18:40:03 - Raw input: {"order_id":"ORD-1755016803587-ML0M7F","customer_id":"CUST-1755016803588-DXHY","cart":[{"id":"7","name":"Beef Burger","price":125,"quantity":1,"unique_item_id":"ITEM-1755016753946-WX54"},{"id":"6","name":"Panta bhat","price":125,"quantity":1,"unique_item_id":"ITEM-1755016753948-OZJQ"}],"customer":{"customer_id":"CUST-1755016803588-DXHY","name":"ase","email":"ase@gmail.com","phone":"01727590390","address":"Daffodil International University | DIU","paymentMethod":"Cash on Delivery","specialInstructions":""},"totals":{"subtotal":250,"delivery_fee":60,"tax":13,"discount":0,"total":323}}
+2025-08-12 18:40:03 - JSON decoded successfully
+2025-08-12 18:40:03 - Cart items count: 2
+2025-08-12 18:40:03 - Generated order ID: ORD-20250812-3B8FC0
+2025-08-12 18:40:03 - Transaction started
+2025-08-12 18:40:03 - Order values - Subtotal: 250, Delivery: 60, Tax: 13, Discount: 0, Total: 323
+2025-08-12 18:40:03 - Order inserted successfully
+2025-08-12 18:40:03 - Processing item 0: Beef Burger, Price: 125, Qty: 1
+2025-08-12 18:40:03 - Processing item 1: Panta bhat, Price: 125, Qty: 1
+2025-08-12 18:40:03 - All items inserted successfully
+2025-08-12 18:40:03 - Transaction committed
+2025-08-12 18:40:03 - Sending response: {"success":true,"message":"Order placed successfully!","order_id":"ORD-20250812-3B8FC0","total_amount":323}
+2025-08-12 18:40:03 - Database connection closed
+2025-08-12 18:40:03 - Script ended
+2025-08-13 05:47:47 - Script started
+2025-08-13 05:47:47 - Database connected successfully
+2025-08-13 05:47:47 - POST request received
+2025-08-13 05:47:47 - Raw input: {"order_id":"ORD-1755056867051-0BLFSO","customer_id":"CUST-1755056867051-RFAW","cart":[{"id":"6","name":"Panta bhat","price":125,"quantity":3,"unique_item_id":"ITEM-1755056823066-3OKY"}],"customer":{"customer_id":"CUST-1755056867051-RFAW","name":"successfully","email":"succ@gmail.com","phone":"01863467234","address":"diu","paymentMethod":"bKash","specialInstructions":"need first."},"totals":{"subtotal":375,"delivery_fee":60,"tax":19,"discount":75,"total":379}}
+2025-08-13 05:47:47 - JSON decoded successfully
+2025-08-13 05:47:47 - Cart items count: 1
+2025-08-13 05:47:47 - Generated order ID: ORD-20250813-341FE4
+2025-08-13 05:47:47 - Transaction started
+2025-08-13 05:47:47 - Order values - Subtotal: 375, Delivery: 60, Tax: 19, Discount: 75, Total: 379
+2025-08-13 05:47:47 - Order inserted successfully
+2025-08-13 05:47:47 - Processing item 0: Panta bhat, Price: 125, Qty: 3
+2025-08-13 05:47:47 - Exception caught: Cannot add or update a child row: a foreign key constraint fails (`main_order`.`order_items`, CONSTRAINT `order_items_ibfk_1` FOREIGN KEY (`order_id`) REFERENCES `all_orders` (`order_id`) ON DELETE CASCADE)
+2025-08-13 05:47:47 - Transaction rolled back
+2025-08-13 05:47:47 - Database connection closed
+2025-08-13 05:47:47 - Script ended
+2025-08-13 05:48:00 - Script started
+2025-08-13 05:48:00 - Database connected successfully
+2025-08-13 05:48:00 - POST request received
+2025-08-13 05:48:00 - Raw input: {"order_id":"ORD-1755056880731-CEULAJ","customer_id":"CUST-1755056880731-WPUJ","cart":[{"id":"6","name":"Panta bhat","price":125,"quantity":3,"unique_item_id":"ITEM-1755056823066-3OKY"}],"customer":{"customer_id":"CUST-1755056880731-WPUJ","name":"successfully","email":"succ@gmail.com","phone":"01863467234","address":"diu","paymentMethod":"Cash on Delivery","specialInstructions":"need first."},"totals":{"subtotal":375,"delivery_fee":60,"tax":19,"discount":75,"total":379}}
+2025-08-13 05:48:00 - JSON decoded successfully
+2025-08-13 05:48:00 - Cart items count: 1
+2025-08-13 05:48:00 - Generated order ID: ORD-20250813-0B872D
+2025-08-13 05:48:00 - Transaction started
+2025-08-13 05:48:00 - Order values - Subtotal: 375, Delivery: 60, Tax: 19, Discount: 75, Total: 379
+2025-08-13 05:48:00 - Order inserted successfully
+2025-08-13 05:48:00 - Processing item 0: Panta bhat, Price: 125, Qty: 3
+2025-08-13 05:48:00 - Exception caught: Cannot add or update a child row: a foreign key constraint fails (`main_order`.`order_items`, CONSTRAINT `order_items_ibfk_1` FOREIGN KEY (`order_id`) REFERENCES `all_orders` (`order_id`) ON DELETE CASCADE)
+2025-08-13 05:48:00 - Transaction rolled back
+2025-08-13 05:48:00 - Database connection closed
+2025-08-13 05:48:00 - Script ended
